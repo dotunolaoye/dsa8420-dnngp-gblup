@@ -1,5 +1,6 @@
 # I ran DNNGP here inside the same outer folds as GBLUP to keep the test lines out of training
 import argparse
+import glob
 import os
 import re
 import subprocess
@@ -72,14 +73,16 @@ for r in [int(x) for x in args.reps.split(",")]:
         best = max(lrs, key=lambda k: inner[k] if inner[k] == inner[k] else -9)
         pd_dir = f"{wd}/pred/"
         os.makedirs(pd_dir, exist_ok=True)
-        pre = subprocess.run([sys.executable, "Scripts/Pre_runner.py", "--Model", f"{wd}/lr{best}/training.model.h5",
+        # I looked the files up by pattern because DNNGP puts the phenotype file name and part number in front of them
+        model = glob.glob(f"{wd}/lr{best}/*.model.h5")[0]
+        pre = subprocess.run([sys.executable, "Scripts/Pre_runner.py", "--Model", model,
                               "--SNP", f"{wd}/test.pkl", "--output", pd_dir],
                              capture_output=True, text=True, cwd="/app")
         # I printed the prediction step and the folder contents once to check what Pre_runner writes
         if r == 1 and f == 1:
             print(pre.stdout[-3000:], pre.stderr[-3000:], flush=True)
             print(os.listdir(f"{wd}/lr{best}"), os.listdir(pd_dir), flush=True)
-        pred = pd.read_csv(f"{pd_dir}/Prediction.ALL.csv")
+        pred = pd.read_csv(glob.glob(f"{pd_dir}/*Prediction.ALL*.csv")[0])
         if r == 1 and f == 1:
             print(pred.head(), pred.shape, flush=True)
 
