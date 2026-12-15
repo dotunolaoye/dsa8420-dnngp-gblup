@@ -1,0 +1,94 @@
+# I ran DNNGP inside the same outer folds as GBLUP. The test lines never enter training,
+# and the learning rate is chosen on DNNGP's own inner split of the training lines.
+import argparse
+import os
+import re
+import subprocess
+import sys
+import time
+
+import pandas as pd
+from scipy.stats import pearsonr
+
+p = argparse.ArgumentParser()
+p.add_argument("--env", type=int, default=0)
+p.add_argument("--reps", default="1,2,3,4,5")
+p.add_argument("--folds", default="1,2,3,4,5")
+p.add_argument("--data", default="/data/dsa8420/data")
+p.add_argument("--out", default="/data/dsa8420/results")
+p.add_argument("--work", default="/tmp/dnngp_work")
+args = p.parse_args()
+
+# In the Indexed Job each pod gets one environment from its completion index
+env_i = args.env if args.env > 0 else int(os.environ["JOB_COMPLETION_INDEX"]) + 1
+env = f"env{env_i}"
+
+# Learning rates tried, both inside the search range of the DNNGP tuning script
+lrs = [0.001, 0.0001]
+fixed = ["--batch_size", "32", "--epoch", "10000", "--dropout1", "0.5", "--dropout2", "0.3",
+         "--patience", "10", "--earlystopping", "50", "--seed", "123", "--cv", "5", "--part", "1"]
+
+pcs = pd.read_csv(f"{args.data}/wheat_pc95.tsv", sep="\t", index_col=0)
+pheno = pd.read_csv(f"{args.data}/pheno.tsv", sep="\t", index_col=0)
+folds = pd.read_csv(f"{args.data}/folds.csv", index_col=0)
+print(env, "PCs", pcs.shape, "pheno", pheno.shape, "folds", folds.shape, flush=True)
+
+os.makedirs(args.out, exist_ok=True)
+out_file = f"{args.out}/dnngp_cv_{env}.csv"
+
+# Folds already in the results file are skipped, so a restarted pod carries on where it stopped
+done = set()
+if os.path.exists(out_file):
+    prev = pd.read_csv(out_file)
+    done = set(zip(prev["rep"], prev["fold"]))
+
+for r in [int(x) for x in args.reps.split(",")]:
+    for f in [int(x) for x in args.folds.split(",")]:
+        if (r, f) in done:
+            continue
+        t0 = time.time()
+        test_ids = folds.index[folds[f"rep{r}"] == f]
+        train_ids = folds.index[folds[f"rep{r}"] != f]
+        wd = f"{args.work}/{env}_rep{r}_fold{f}"
+        os.makedirs(wd, exist_ok=True)
+
+        # Pickles are written here so they match the pandas version inside the DNNGP image
+        pcs.loc[train_ids].to_pickle(f"{wd}/train.pkl")
+        pcs.loc[test_ids].to_pickle(f"{wd}/test.pkl")
+        pheno.loc[train_ids, [env]].to_csv(f"{wd}/train_pheno.tsv", sep="\t", index_label="ID")
+
+        inner = {}
+        for lr in lrs:
+            od = f"{wd}/lr{lr}/"
+            os.makedirs(od, exist_ok=True)
+            cmd = [sys.executable, "Scripts/dnngp_runner.py", "--lr", str(lr)] + fixed + [
+                "--snp", f"{wd}/train.pkl", "--pheno", f"{wd}/train_pheno.tsv", "--output", od]
+            run = subprocess.run(cmd, capture_output=True, text=True, cwd="/app")
+            stat = re.findall(r"statistic=([-+]?[0-9]*\.?[0-9]+(?:[eE][-+]?[0-9]+)?)", run.stdout)
+            inner[lr] = float(stat[0]) if stat else float("nan")
+            print(env, "rep", r, "fold", f, "lr", lr, "inner r", inner[lr], flush=True)
+            if not stat:
+                print(run.stdout[-2000:], run.stderr[-2000:], flush=True)
+
+        best = max(lrs, key=lambda k: inner[k] if inner[k] == inner[k] else -9)
+        pd_dir = f"{wd}/pred/"
+        os.makedirs(pd_dir, exist_ok=True)
+        pre = subprocess.run([sys.executable, "Scripts/Pre_runner.py", "--Model", f"{wd}/lr{best}/training.model.h5",
+                              "--SNP", f"{wd}/test.pkl", "--output", pd_dir],
+                             capture_output=True, text=True, cwd="/app")
+        pred = pd.read_csv(f"{pd_dir}/Prediction.ALL.csv")
+        if r == 1 and f == 1:
+            print(pre.stdout[-1000:], pre.stderr[-1000:], flush=True)
+            print(pred.head(), pred.shape, flush=True)
+
+        # I used the last column as the prediction, in the row order of test.pkl
+        yhat = pred.iloc[:, -1].to_numpy()
+        obs = pheno.loc[test_ids, env].to_numpy()
+        acc = pearsonr(obs, yhat)[0] if len(yhat) == len(obs) else float("nan")
+
+        row = pd.DataFrame([{"method": "DNNGP", "env": env, "rep": r, "fold": f,
+                             "n_test": len(test_ids), "r": acc, "best_lr": best,
+                             "inner_r_lr0.001": inner[0.001], "inner_r_lr0.0001": inner[0.0001],
+                             "seconds": round(time.time() - t0, 1)}])
+        row.to_csv(out_file, mode="a", header=not os.path.exists(out_file), index=False)
+        print(row.to_string(index=False), flush=True)
