@@ -86,8 +86,8 @@ for r in [int(x) for x in args.reps.split(",")]:
         if r == 1 and f == 1:
             print(pred.head(), pred.shape, flush=True)
 
-        # I took the last column as the prediction to match the row order of test.pkl
-        yhat = pred.iloc[:, -1].to_numpy()
+        # I matched the predictions to the test lines by ID to avoid relying on row order
+        yhat = pred.set_index("ID").loc[test_ids, "Prediction"].to_numpy()
         obs = pheno.loc[test_ids, env].to_numpy()
         acc = pearsonr(obs, yhat)[0] if len(yhat) == len(obs) else float("nan")
 
