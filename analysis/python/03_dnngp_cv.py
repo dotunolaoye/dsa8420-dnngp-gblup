@@ -75,10 +75,12 @@ for r in [int(x) for x in args.reps.split(",")]:
         pre = subprocess.run([sys.executable, "Scripts/Pre_runner.py", "--Model", f"{wd}/lr{best}/training.model.h5",
                               "--SNP", f"{wd}/test.pkl", "--output", pd_dir],
                              capture_output=True, text=True, cwd="/app")
-        pred = pd.read_csv(f"{pd_dir}/Prediction.ALL.csv")
-        # I printed the prediction file once to check which column holds the predictions
+        # I printed the prediction step and the folder contents once to check what Pre_runner writes
         if r == 1 and f == 1:
-            print(pre.stdout[-1000:], pre.stderr[-1000:], flush=True)
+            print(pre.stdout[-3000:], pre.stderr[-3000:], flush=True)
+            print(os.listdir(f"{wd}/lr{best}"), os.listdir(pd_dir), flush=True)
+        pred = pd.read_csv(f"{pd_dir}/Prediction.ALL.csv")
+        if r == 1 and f == 1:
             print(pred.head(), pred.shape, flush=True)
 
         # I took the last column as the prediction to match the row order of test.pkl
