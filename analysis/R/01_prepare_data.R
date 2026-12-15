@@ -1,10 +1,10 @@
-# So, I prepared the BGLR wheat data for both models. DNNGP gets principal components, both models get the same phenotypes and the same repeated 5-fold assignments.
+# I prepared the BGLR wheat data here to give GBLUP and DNNGP the same phenotypes and the same folds
 library(BGLR)
 
 out = "/data/dsa8420/data"
 dir.create(out, recursive = TRUE, showWarnings = FALSE)
 
-# Looking at the data
+# I looked at the data to check the dimensions, marker coding and missing values
 data(wheat)
 dim(wheat.X)
 dim(wheat.Y)
@@ -13,16 +13,16 @@ colnames(wheat.Y)
 summary(wheat.Y)
 sum(is.na(wheat.Y))
 
-# The wheat files have no row names, so I gave the lines IDs in their original order
+# I gave the lines IDs in their original order because the wheat files have no row names
 ids = paste0("L", 1:nrow(wheat.X))
 
-# Phenotypes, wheat.Y columns 1, 2, 4 and 5 renamed env1 to env4
+# I renamed wheat.Y columns 1, 2, 4 and 5 to env1 to env4 to give them plain names
 pheno = data.frame(ID = ids, env1 = wheat.Y[, 1], env2 = wheat.Y[, 2],
                    env3 = wheat.Y[, 3], env4 = wheat.Y[, 4])
 head(pheno)
 write.table(pheno, file.path(out, "pheno.tsv"), sep = "\t", quote = FALSE, row.names = FALSE)
 
-# Principal components for DNNGP, kept up to 95% of the marker variance as in the DNNGP wheat example
+# I kept PCs up to 95% of the marker variance to follow the DNNGP wheat example
 pca = prcomp(wheat.X, center = TRUE, scale. = TRUE)
 cum_var = cumsum(pca$sdev^2) / sum(pca$sdev^2)
 k = which(cum_var >= 0.95)[1]
@@ -32,7 +32,7 @@ pcs = data.frame(ID = ids, pca$x[, 1:k])
 pcs[1:3, 1:5]
 write.table(pcs, file.path(out, "wheat_pc95.tsv"), sep = "\t", quote = FALSE, row.names = FALSE)
 
-# Repeated 5-fold assignments, one column per repeat, shared by GBLUP and DNNGP
+# I made one fold column per repeat to use the same test lines for GBLUP and DNNGP
 set.seed(123)
 folds = data.frame(ID = ids)
 for (r in 1:5) folds[[paste0("rep", r)]] = sample(rep(1:5, length.out = length(ids)))

@@ -1,5 +1,4 @@
-# I ran DNNGP inside the same outer folds as GBLUP. The test lines never enter training,
-# and the learning rate is chosen on DNNGP's own inner split of the training lines.
+# I ran DNNGP here inside the same outer folds as GBLUP to keep the test lines out of training
 import argparse
 import os
 import re
@@ -19,11 +18,11 @@ p.add_argument("--out", default="/data/dsa8420/results")
 p.add_argument("--work", default="/tmp/dnngp_work")
 args = p.parse_args()
 
-# In the Indexed Job each pod gets one environment from its completion index
+# I took the environment from the completion index to give each pod of the Indexed Job its own environment
 env_i = args.env if args.env > 0 else int(os.environ["JOB_COMPLETION_INDEX"]) + 1
 env = f"env{env_i}"
 
-# Learning rates tried, both inside the search range of the DNNGP tuning script
+# I tried two learning rates from the DNNGP tuning range to choose one on the inner split of the training lines
 lrs = [0.001, 0.0001]
 fixed = ["--batch_size", "32", "--epoch", "10000", "--dropout1", "0.5", "--dropout2", "0.3",
          "--patience", "10", "--earlystopping", "50", "--seed", "123", "--cv", "5", "--part", "1"]
@@ -36,7 +35,7 @@ print(env, "PCs", pcs.shape, "pheno", pheno.shape, "folds", folds.shape, flush=T
 os.makedirs(args.out, exist_ok=True)
 out_file = f"{args.out}/dnngp_cv_{env}.csv"
 
-# Folds already in the results file are skipped, so a restarted pod carries on where it stopped
+# I skipped folds already in the results file to let a restarted pod carry on where it stopped
 done = set()
 if os.path.exists(out_file):
     prev = pd.read_csv(out_file)
@@ -52,7 +51,7 @@ for r in [int(x) for x in args.reps.split(",")]:
         wd = f"{args.work}/{env}_rep{r}_fold{f}"
         os.makedirs(wd, exist_ok=True)
 
-        # Pickles are written here so they match the pandas version inside the DNNGP image
+        # I wrote the pickles inside the job to match the pandas version of the DNNGP image
         pcs.loc[train_ids].to_pickle(f"{wd}/train.pkl")
         pcs.loc[test_ids].to_pickle(f"{wd}/test.pkl")
         pheno.loc[train_ids, [env]].to_csv(f"{wd}/train_pheno.tsv", sep="\t", index_label="ID")
@@ -77,11 +76,12 @@ for r in [int(x) for x in args.reps.split(",")]:
                               "--SNP", f"{wd}/test.pkl", "--output", pd_dir],
                              capture_output=True, text=True, cwd="/app")
         pred = pd.read_csv(f"{pd_dir}/Prediction.ALL.csv")
+        # I printed the prediction file once to check which column holds the predictions
         if r == 1 and f == 1:
             print(pre.stdout[-1000:], pre.stderr[-1000:], flush=True)
             print(pred.head(), pred.shape, flush=True)
 
-        # I used the last column as the prediction, in the row order of test.pkl
+        # I took the last column as the prediction to match the row order of test.pkl
         yhat = pred.iloc[:, -1].to_numpy()
         obs = pheno.loc[test_ids, env].to_numpy()
         acc = pearsonr(obs, yhat)[0] if len(yhat) == len(obs) else float("nan")
