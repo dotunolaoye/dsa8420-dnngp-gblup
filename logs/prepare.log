@@ -1,0 +1,59 @@
+Installing package into ‘/usr/local/lib/R/site-library’
+(as ‘lib’ is unspecified)
+also installing the dependency ‘truncnorm’
+
+trying URL 'https://p3m.dev/cran/__linux__/noble/2025-02-27/src/contrib/truncnorm_1.0-9.tar.gz'
+Content type 'binary/octet-stream' length 21813 bytes (21 KB)
+==================================================
+downloaded 21 KB
+
+trying URL 'https://p3m.dev/cran/__linux__/noble/2025-02-27/src/contrib/BGLR_1.1.3.tar.gz'
+Content type 'binary/octet-stream' length 4614542 bytes (4.4 MB)
+==================================================
+downloaded 4.4 MB
+
+* installing *binary* package ‘truncnorm’ ...
+* DONE (truncnorm)
+* installing *binary* package ‘BGLR’ ...
+* DONE (BGLR)
+
+The downloaded source packages are in
+	‘/tmp/RtmpGVEaj2/downloaded_packages’
+[1]  599 1279
+[1] 599   4
+wheat.X
+     0      1 
+336588 429533 
+[1] "1" "2" "4" "5"
+       1                  2                 4                  5           
+ Min.   :-2.41866   Min.   :-2.9496   Min.   :-3.35060   Min.   :-3.57563  
+ 1st Qu.:-0.68791   1st Qu.:-0.5956   1st Qu.:-0.68676   1st Qu.:-0.61621  
+ Median : 0.07965   Median : 0.0195   Median : 0.01683   Median :-0.02775  
+ Mean   : 0.00000   Mean   : 0.0000   Mean   : 0.00000   Mean   : 0.00000  
+ 3rd Qu.: 0.70782   3rd Qu.: 0.6009   3rd Qu.: 0.62617   3rd Qu.: 0.61580  
+ Max.   : 3.27892   Max.   : 2.7066   Max.   : 4.87538   Max.   : 2.79220  
+[1] 0
+     ID       env1        env2        env3       env4
+775  L1  1.6716295 -1.72746986 -1.89028479  0.0509159
+2166 L2 -0.2527028  0.40952243  0.30938553 -1.7387588
+2167 L3  0.3418151 -0.64862633 -0.79955921 -1.0535691
+2465 L4  0.7854395  0.09394919  0.57046773  0.5517574
+3881 L5  0.9983176 -0.28248062  1.61868192 -0.1142848
+3889 L6  2.3360969  0.62647587  0.07353311  0.7195856
+[1] 265
+[1] 0.9504004
+  ID       PC1      PC2         PC3      PC4
+1 L1 -14.38177 7.203830 -13.4374668 1.647940
+2 L2 -11.61214 2.134614   0.4091658 3.387221
+3 L3 -11.68827 2.018760   0.4207222 3.434676
+  ID rep1 rep2 rep3 rep4 rep5
+1 L1    5    5    3    3    5
+2 L2    3    5    4    1    1
+3 L3    4    2    4    5    4
+4 L4    1    3    1    5    3
+5 L5    5    1    2    1    5
+6 L6    3    1    2    5    1
+
+  1   2   3   4   5 
+120 120 120 120 119 
+[1] "folds.csv"      "pheno.tsv"      "wheat_pc95.tsv"

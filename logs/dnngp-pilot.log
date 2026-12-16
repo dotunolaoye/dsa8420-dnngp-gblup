@@ -1,0 +1,17 @@
+env1 PCs (599, 265) pheno (599, 4) folds (599, 5)
+env1 rep 1 fold 1 lr 0.001 inner r 0.1724705954073909
+env1 rep 1 fold 1 lr 0.0001 inner r 0.11796463274352834
+Model : /tmp/dnngp_work/env1_rep1_fold1/lr0.001/train_phenotraining1.model.h5
+SNP : /tmp/dnngp_work/env1_rep1_fold1/test.pkl
+Output : /tmp/dnngp_work/env1_rep1_fold1/pred/
+Running time: 0.32678699493408203 Seconds
+ 
+['train_phenotraining1.model.h5', 'train_phenoModelhistory1.csv', 'train_phenoPrediction.validation1.csv'] ['Prediction.ALL.csv']
+    ID  Prediction
+0   L4    0.349788
+1  L12    1.750551
+2  L15    0.366657
+3  L17    1.684732
+4  L18    0.260955 (120, 2)
+method  env  rep  fold  n_test        r  best_lr  inner_r_lr0.001  inner_r_lr0.0001  seconds
+ DNNGP env1    1     1     120 0.189993    0.001         0.172471          0.117965    414.3

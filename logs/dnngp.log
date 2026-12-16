@@ -1,0 +1,452 @@
+[pod/dsa8420-dnngp-0-xll8b/dnngp] env1 PCs (599, 265) pheno (599, 4) folds (599, 5)
+[pod/dsa8420-dnngp-0-xll8b/dnngp] env1 rep 1 fold 1 lr 0.001 inner r 0.1724705954073909
+[pod/dsa8420-dnngp-0-xll8b/dnngp] env1 rep 1 fold 1 lr 0.0001 inner r 0.11796463274352834
+[pod/dsa8420-dnngp-0-xll8b/dnngp] Model : /tmp/dnngp_work/env1_rep1_fold1/lr0.001/train_phenotraining1.model.h5
+[pod/dsa8420-dnngp-0-xll8b/dnngp] SNP : /tmp/dnngp_work/env1_rep1_fold1/test.pkl
+[pod/dsa8420-dnngp-0-xll8b/dnngp] Output : /tmp/dnngp_work/env1_rep1_fold1/pred/
+[pod/dsa8420-dnngp-0-xll8b/dnngp] Running time: 0.3614466190338135 Seconds
+[pod/dsa8420-dnngp-0-xll8b/dnngp]  
+[pod/dsa8420-dnngp-0-xll8b/dnngp] ['train_phenotraining1.model.h5', 'train_phenoModelhistory1.csv', 'train_phenoPrediction.validation1.csv'] ['Prediction.ALL.csv']
+[pod/dsa8420-dnngp-0-xll8b/dnngp]     ID  Prediction
+[pod/dsa8420-dnngp-0-xll8b/dnngp] 0   L4    0.349788
+[pod/dsa8420-dnngp-0-xll8b/dnngp] 1  L12    1.750551
+[pod/dsa8420-dnngp-0-xll8b/dnngp] 2  L15    0.366657
+[pod/dsa8420-dnngp-0-xll8b/dnngp] 3  L17    1.684732
+[pod/dsa8420-dnngp-0-xll8b/dnngp] 4  L18    0.260955 (120, 2)
+[pod/dsa8420-dnngp-0-xll8b/dnngp] method  env  rep  fold  n_test        r  best_lr  inner_r_lr0.001  inner_r_lr0.0001  seconds
+[pod/dsa8420-dnngp-0-xll8b/dnngp]  DNNGP env1    1     1     120 0.189993    0.001         0.172471          0.117965    475.0
+[pod/dsa8420-dnngp-0-xll8b/dnngp] env1 rep 1 fold 2 lr 0.001 inner r 0.5298855309173375
+[pod/dsa8420-dnngp-0-xll8b/dnngp] env1 rep 1 fold 2 lr 0.0001 inner r 0.1009608961991274
+[pod/dsa8420-dnngp-0-xll8b/dnngp] method  env  rep  fold  n_test        r  best_lr  inner_r_lr0.001  inner_r_lr0.0001  seconds
+[pod/dsa8420-dnngp-0-xll8b/dnngp]  DNNGP env1    1     2     120 0.293873    0.001         0.529886          0.100961    835.3
+[pod/dsa8420-dnngp-0-xll8b/dnngp] env1 rep 1 fold 3 lr 0.001 inner r 0.08150306942157176
+[pod/dsa8420-dnngp-0-xll8b/dnngp] env1 rep 1 fold 3 lr 0.0001 inner r 0.04370732428066649
+[pod/dsa8420-dnngp-0-xll8b/dnngp] method  env  rep  fold  n_test        r  best_lr  inner_r_lr0.001  inner_r_lr0.0001  seconds
+[pod/dsa8420-dnngp-0-xll8b/dnngp]  DNNGP env1    1     3     120 0.153183    0.001         0.081503          0.043707    175.3
+[pod/dsa8420-dnngp-0-xll8b/dnngp] env1 rep 1 fold 4 lr 0.001 inner r 0.39508111737859697
+[pod/dsa8420-dnngp-0-xll8b/dnngp] env1 rep 1 fold 4 lr 0.0001 inner r 0.17748003033809318
+[pod/dsa8420-dnngp-0-xll8b/dnngp] method  env  rep  fold  n_test        r  best_lr  inner_r_lr0.001  inner_r_lr0.0001  seconds
+[pod/dsa8420-dnngp-0-xll8b/dnngp]  DNNGP env1    1     4     120 0.384233    0.001         0.395081           0.17748   1316.0
+[pod/dsa8420-dnngp-0-xll8b/dnngp] env1 rep 1 fold 5 lr 0.001 inner r 0.41287708477162827
+[pod/dsa8420-dnngp-0-xll8b/dnngp] env1 rep 1 fold 5 lr 0.0001 inner r 0.18934444421229857
+[pod/dsa8420-dnngp-0-xll8b/dnngp] method  env  rep  fold  n_test      r  best_lr  inner_r_lr0.001  inner_r_lr0.0001  seconds
+[pod/dsa8420-dnngp-0-xll8b/dnngp]  DNNGP env1    1     5     119 0.1208    0.001         0.412877          0.189344    416.6
+[pod/dsa8420-dnngp-0-xll8b/dnngp] env1 rep 2 fold 1 lr 0.001 inner r 0.4409557185641471
+[pod/dsa8420-dnngp-0-xll8b/dnngp] env1 rep 2 fold 1 lr 0.0001 inner r 0.21483026549718276
+[pod/dsa8420-dnngp-0-xll8b/dnngp] method  env  rep  fold  n_test        r  best_lr  inner_r_lr0.001  inner_r_lr0.0001  seconds
+[pod/dsa8420-dnngp-0-xll8b/dnngp]  DNNGP env1    2     1     120 0.189917    0.001         0.440956           0.21483   1076.3
+[pod/dsa8420-dnngp-0-xll8b/dnngp] env1 rep 2 fold 2 lr 0.001 inner r 0.40679022647750784
+[pod/dsa8420-dnngp-0-xll8b/dnngp] env1 rep 2 fold 2 lr 0.0001 inner r -0.07785122293471808
+[pod/dsa8420-dnngp-0-xll8b/dnngp] method  env  rep  fold  n_test        r  best_lr  inner_r_lr0.001  inner_r_lr0.0001  seconds
+[pod/dsa8420-dnngp-0-xll8b/dnngp]  DNNGP env1    2     2     120 0.501881    0.001          0.40679         -0.077851   1135.9
+[pod/dsa8420-dnngp-0-xll8b/dnngp] env1 rep 2 fold 3 lr 0.001 inner r 0.342858124223038
+[pod/dsa8420-dnngp-0-xll8b/dnngp] env1 rep 2 fold 3 lr 0.0001 inner r 0.0574207880637812
+[pod/dsa8420-dnngp-0-xll8b/dnngp] method  env  rep  fold  n_test        r  best_lr  inner_r_lr0.001  inner_r_lr0.0001  seconds
+[pod/dsa8420-dnngp-0-xll8b/dnngp]  DNNGP env1    2     3     120 0.346829    0.001         0.342858          0.057421    594.7
+[pod/dsa8420-dnngp-0-xll8b/dnngp] env1 rep 2 fold 4 lr 0.001 inner r 0.29662177990704697
+[pod/dsa8420-dnngp-0-xll8b/dnngp] env1 rep 2 fold 4 lr 0.0001 inner r 0.07503446951281295
+[pod/dsa8420-dnngp-0-xll8b/dnngp] method  env  rep  fold  n_test        r  best_lr  inner_r_lr0.001  inner_r_lr0.0001  seconds
+[pod/dsa8420-dnngp-0-xll8b/dnngp]  DNNGP env1    2     4     120 0.304545    0.001         0.296622          0.075034    954.6
+[pod/dsa8420-dnngp-0-xll8b/dnngp] env1 rep 2 fold 5 lr 0.001 inner r 0.09372788052497522
+[pod/dsa8420-dnngp-0-xll8b/dnngp] env1 rep 2 fold 5 lr 0.0001 inner r 0.052918787125888635
+[pod/dsa8420-dnngp-0-xll8b/dnngp] method  env  rep  fold  n_test        r  best_lr  inner_r_lr0.001  inner_r_lr0.0001  seconds
+[pod/dsa8420-dnngp-0-xll8b/dnngp]  DNNGP env1    2     5     119 0.000481    0.001         0.093728          0.052919    174.3
+[pod/dsa8420-dnngp-0-xll8b/dnngp] env1 rep 3 fold 1 lr 0.001 inner r 0.4522848531301955
+[pod/dsa8420-dnngp-0-xll8b/dnngp] env1 rep 3 fold 1 lr 0.0001 inner r -0.021840595308466625
+[pod/dsa8420-dnngp-0-xll8b/dnngp] method  env  rep  fold  n_test        r  best_lr  inner_r_lr0.001  inner_r_lr0.0001  seconds
+[pod/dsa8420-dnngp-0-xll8b/dnngp]  DNNGP env1    3     1     120 0.498199    0.001         0.452285         -0.021841   1014.6
+[pod/dsa8420-dnngp-0-xll8b/dnngp] env1 rep 3 fold 2 lr 0.001 inner r 0.3691836489761785
+[pod/dsa8420-dnngp-0-xll8b/dnngp] env1 rep 3 fold 2 lr 0.0001 inner r 0.2689849217709257
+[pod/dsa8420-dnngp-0-xll8b/dnngp] method  env  rep  fold  n_test        r  best_lr  inner_r_lr0.001  inner_r_lr0.0001  seconds
+[pod/dsa8420-dnngp-0-xll8b/dnngp]  DNNGP env1    3     2     120 0.157096    0.001         0.369184          0.268985    534.6
+[pod/dsa8420-dnngp-0-xll8b/dnngp] env1 rep 3 fold 3 lr 0.001 inner r 0.3276057813722511
+[pod/dsa8420-dnngp-0-xll8b/dnngp] env1 rep 3 fold 3 lr 0.0001 inner r 0.14747248964297316
+[pod/dsa8420-dnngp-0-xll8b/dnngp] method  env  rep  fold  n_test        r  best_lr  inner_r_lr0.001  inner_r_lr0.0001  seconds
+[pod/dsa8420-dnngp-0-xll8b/dnngp]  DNNGP env1    3     3     120 0.202288    0.001         0.327606          0.147472    234.6
+[pod/dsa8420-dnngp-0-xll8b/dnngp] env1 rep 3 fold 4 lr 0.001 inner r 0.376510755451271
+[pod/dsa8420-dnngp-0-xll8b/dnngp] env1 rep 3 fold 4 lr 0.0001 inner r -0.014628716518740599
+[pod/dsa8420-dnngp-0-xll8b/dnngp] method  env  rep  fold  n_test        r  best_lr  inner_r_lr0.001  inner_r_lr0.0001  seconds
+[pod/dsa8420-dnngp-0-xll8b/dnngp]  DNNGP env1    3     4     120 0.261259    0.001         0.376511         -0.014629   2191.1
+[pod/dsa8420-dnngp-0-xll8b/dnngp] env1 rep 3 fold 5 lr 0.001 inner r 0.3265141882964627
+[pod/dsa8420-dnngp-0-xll8b/dnngp] env1 rep 3 fold 5 lr 0.0001 inner r -0.020650540497392608
+[pod/dsa8420-dnngp-0-xll8b/dnngp] method  env  rep  fold  n_test        r  best_lr  inner_r_lr0.001  inner_r_lr0.0001  seconds
+[pod/dsa8420-dnngp-0-xll8b/dnngp]  DNNGP env1    3     5     119 0.257231    0.001         0.326514         -0.020651   1272.9
+[pod/dsa8420-dnngp-0-xll8b/dnngp] env1 rep 4 fold 1 lr 0.001 inner r 0.3045578705619107
+[pod/dsa8420-dnngp-0-xll8b/dnngp] env1 rep 4 fold 1 lr 0.0001 inner r 0.07928641476079604
+[pod/dsa8420-dnngp-0-xll8b/dnngp] method  env  rep  fold  n_test        r  best_lr  inner_r_lr0.001  inner_r_lr0.0001  seconds
+[pod/dsa8420-dnngp-0-xll8b/dnngp]  DNNGP env1    4     1     120 0.258563    0.001         0.304558          0.079286    775.1
+[pod/dsa8420-dnngp-0-xll8b/dnngp] env1 rep 4 fold 2 lr 0.001 inner r 0.24714840031540858
+[pod/dsa8420-dnngp-0-xll8b/dnngp] env1 rep 4 fold 2 lr 0.0001 inner r 0.10102451589777592
+[pod/dsa8420-dnngp-0-xll8b/dnngp] method  env  rep  fold  n_test        r  best_lr  inner_r_lr0.001  inner_r_lr0.0001  seconds
+[pod/dsa8420-dnngp-0-xll8b/dnngp]  DNNGP env1    4     2     120 0.195482    0.001         0.247148          0.101025    355.2
+[pod/dsa8420-dnngp-0-xll8b/dnngp] env1 rep 4 fold 3 lr 0.001 inner r 0.04720414136984495
+[pod/dsa8420-dnngp-0-xll8b/dnngp] env1 rep 4 fold 3 lr 0.0001 inner r 0.024267409573179726
+[pod/dsa8420-dnngp-0-xll8b/dnngp] method  env  rep  fold  n_test        r  best_lr  inner_r_lr0.001  inner_r_lr0.0001  seconds
+[pod/dsa8420-dnngp-0-xll8b/dnngp]  DNNGP env1    4     3     120 0.043101    0.001         0.047204          0.024267    175.2
+[pod/dsa8420-dnngp-0-xll8b/dnngp] env1 rep 4 fold 4 lr 0.001 inner r 0.3688605828162094
+[pod/dsa8420-dnngp-0-xll8b/dnngp] env1 rep 4 fold 4 lr 0.0001 inner r -0.11434010008820056
+[pod/dsa8420-dnngp-0-xll8b/dnngp] method  env  rep  fold  n_test        r  best_lr  inner_r_lr0.001  inner_r_lr0.0001  seconds
+[pod/dsa8420-dnngp-0-xll8b/dnngp]  DNNGP env1    4     4     120 0.445375    0.001         0.368861          -0.11434   1255.3
+[pod/dsa8420-dnngp-0-xll8b/dnngp] env1 rep 4 fold 5 lr 0.001 inner r 0.4328577700058976
+[pod/dsa8420-dnngp-0-xll8b/dnngp] env1 rep 4 fold 5 lr 0.0001 inner r 0.011652414244644207
+[pod/dsa8420-dnngp-0-xll8b/dnngp] method  env  rep  fold  n_test        r  best_lr  inner_r_lr0.001  inner_r_lr0.0001  seconds
+[pod/dsa8420-dnngp-0-xll8b/dnngp]  DNNGP env1    4     5     119 0.429506    0.001         0.432858          0.011652    834.8
+[pod/dsa8420-dnngp-0-xll8b/dnngp] env1 rep 5 fold 1 lr 0.001 inner r 0.24223579683271396
+[pod/dsa8420-dnngp-0-xll8b/dnngp] env1 rep 5 fold 1 lr 0.0001 inner r -0.009760607527782086
+[pod/dsa8420-dnngp-0-xll8b/dnngp] method  env  rep  fold  n_test        r  best_lr  inner_r_lr0.001  inner_r_lr0.0001  seconds
+[pod/dsa8420-dnngp-0-xll8b/dnngp]  DNNGP env1    5     1     120 0.175024    0.001         0.242236         -0.009761    355.2
+[pod/dsa8420-dnngp-0-xll8b/dnngp] env1 rep 5 fold 2 lr 0.001 inner r -0.13506293934893077
+[pod/dsa8420-dnngp-0-xll8b/dnngp] env1 rep 5 fold 2 lr 0.0001 inner r -0.13617001963519126
+[pod/dsa8420-dnngp-0-xll8b/dnngp] method  env  rep  fold  n_test         r  best_lr  inner_r_lr0.001  inner_r_lr0.0001  seconds
+[pod/dsa8420-dnngp-0-xll8b/dnngp]  DNNGP env1    5     2     120 -0.041931    0.001        -0.135063          -0.13617    175.1
+[pod/dsa8420-dnngp-0-xll8b/dnngp] env1 rep 5 fold 3 lr 0.001 inner r 0.1793311803781168
+[pod/dsa8420-dnngp-0-xll8b/dnngp] env1 rep 5 fold 3 lr 0.0001 inner r 0.036588780921931977
+[pod/dsa8420-dnngp-0-xll8b/dnngp] method  env  rep  fold  n_test        r  best_lr  inner_r_lr0.001  inner_r_lr0.0001  seconds
+[pod/dsa8420-dnngp-0-xll8b/dnngp]  DNNGP env1    5     3     120 0.234767    0.001         0.179331          0.036589    655.3
+[pod/dsa8420-dnngp-0-xll8b/dnngp] env1 rep 5 fold 4 lr 0.001 inner r 0.1792076239253676
+[pod/dsa8420-dnngp-0-xll8b/dnngp] env1 rep 5 fold 4 lr 0.0001 inner r 0.13987004552740911
+[pod/dsa8420-dnngp-0-xll8b/dnngp] method  env  rep  fold  n_test        r  best_lr  inner_r_lr0.001  inner_r_lr0.0001  seconds
+[pod/dsa8420-dnngp-0-xll8b/dnngp]  DNNGP env1    5     4     120 0.013962    0.001         0.179208           0.13987    166.2
+[pod/dsa8420-dnngp-0-xll8b/dnngp] env1 rep 5 fold 5 lr 0.001 inner r 0.4211195507776081
+[pod/dsa8420-dnngp-0-xll8b/dnngp] env1 rep 5 fold 5 lr 0.0001 inner r -0.03286192717492028
+[pod/dsa8420-dnngp-0-xll8b/dnngp] method  env  rep  fold  n_test        r  best_lr  inner_r_lr0.001  inner_r_lr0.0001  seconds
+[pod/dsa8420-dnngp-0-xll8b/dnngp]  DNNGP env1    5     5     119 0.410504    0.001          0.42112         -0.032862   1075.0
+[pod/dsa8420-dnngp-1-qs52d/dnngp] env2 PCs (599, 265) pheno (599, 4) folds (599, 5)
+[pod/dsa8420-dnngp-1-qs52d/dnngp] env2 rep 1 fold 1 lr 0.001 inner r -0.09096684108131464
+[pod/dsa8420-dnngp-1-qs52d/dnngp] env2 rep 1 fold 1 lr 0.0001 inner r -0.0920602341347541
+[pod/dsa8420-dnngp-1-qs52d/dnngp] Model : /tmp/dnngp_work/env2_rep1_fold1/lr0.001/train_phenotraining1.model.h5
+[pod/dsa8420-dnngp-1-qs52d/dnngp] SNP : /tmp/dnngp_work/env2_rep1_fold1/test.pkl
+[pod/dsa8420-dnngp-1-qs52d/dnngp] Output : /tmp/dnngp_work/env2_rep1_fold1/pred/
+[pod/dsa8420-dnngp-1-qs52d/dnngp] Running time: 0.34743165969848633 Seconds
+[pod/dsa8420-dnngp-1-qs52d/dnngp]  
+[pod/dsa8420-dnngp-1-qs52d/dnngp] ['train_phenotraining1.model.h5', 'train_phenoModelhistory1.csv', 'train_phenoPrediction.validation1.csv'] ['Prediction.ALL.csv']
+[pod/dsa8420-dnngp-1-qs52d/dnngp]     ID  Prediction
+[pod/dsa8420-dnngp-1-qs52d/dnngp] 0   L4   -0.024561
+[pod/dsa8420-dnngp-1-qs52d/dnngp] 1  L12    0.045153
+[pod/dsa8420-dnngp-1-qs52d/dnngp] 2  L15    0.014568
+[pod/dsa8420-dnngp-1-qs52d/dnngp] 3  L17    0.036071
+[pod/dsa8420-dnngp-1-qs52d/dnngp] 4  L18    0.015917 (120, 2)
+[pod/dsa8420-dnngp-1-qs52d/dnngp] method  env  rep  fold  n_test        r  best_lr  inner_r_lr0.001  inner_r_lr0.0001  seconds
+[pod/dsa8420-dnngp-1-qs52d/dnngp]  DNNGP env2    1     1     120 0.138744    0.001        -0.090967          -0.09206    175.6
+[pod/dsa8420-dnngp-1-qs52d/dnngp] env2 rep 1 fold 2 lr 0.001 inner r 0.43602829157157885
+[pod/dsa8420-dnngp-1-qs52d/dnngp] env2 rep 1 fold 2 lr 0.0001 inner r 0.0777460642033074
+[pod/dsa8420-dnngp-1-qs52d/dnngp] method  env  rep  fold  n_test        r  best_lr  inner_r_lr0.001  inner_r_lr0.0001  seconds
+[pod/dsa8420-dnngp-1-qs52d/dnngp]  DNNGP env2    1     2     120 0.320578    0.001         0.436028          0.077746    955.5
+[pod/dsa8420-dnngp-1-qs52d/dnngp] env2 rep 1 fold 3 lr 0.001 inner r 0.3419403772006411
+[pod/dsa8420-dnngp-1-qs52d/dnngp] env2 rep 1 fold 3 lr 0.0001 inner r 0.07548436923721535
+[pod/dsa8420-dnngp-1-qs52d/dnngp] method  env  rep  fold  n_test        r  best_lr  inner_r_lr0.001  inner_r_lr0.0001  seconds
+[pod/dsa8420-dnngp-1-qs52d/dnngp]  DNNGP env2    1     3     120 0.535068    0.001          0.34194          0.075484    655.4
+[pod/dsa8420-dnngp-1-qs52d/dnngp] env2 rep 1 fold 4 lr 0.001 inner r 0.2777027259480429
+[pod/dsa8420-dnngp-1-qs52d/dnngp] env2 rep 1 fold 4 lr 0.0001 inner r 0.07793166804863294
+[pod/dsa8420-dnngp-1-qs52d/dnngp] method  env  rep  fold  n_test        r  best_lr  inner_r_lr0.001  inner_r_lr0.0001  seconds
+[pod/dsa8420-dnngp-1-qs52d/dnngp]  DNNGP env2    1     4     120 0.184062    0.001         0.277703          0.077932    415.6
+[pod/dsa8420-dnngp-1-qs52d/dnngp] env2 rep 1 fold 5 lr 0.001 inner r -0.008735513013476526
+[pod/dsa8420-dnngp-1-qs52d/dnngp] env2 rep 1 fold 5 lr 0.0001 inner r -0.009935822486457954
+[pod/dsa8420-dnngp-1-qs52d/dnngp] method  env  rep  fold  n_test         r  best_lr  inner_r_lr0.001  inner_r_lr0.0001  seconds
+[pod/dsa8420-dnngp-1-qs52d/dnngp]  DNNGP env2    1     5     119 -0.139789    0.001        -0.008736         -0.009936    175.0
+[pod/dsa8420-dnngp-1-qs52d/dnngp] env2 rep 2 fold 1 lr 0.001 inner r 0.26332138562268337
+[pod/dsa8420-dnngp-1-qs52d/dnngp] env2 rep 2 fold 1 lr 0.0001 inner r 0.22917494195629395
+[pod/dsa8420-dnngp-1-qs52d/dnngp] method  env  rep  fold  n_test        r  best_lr  inner_r_lr0.001  inner_r_lr0.0001  seconds
+[pod/dsa8420-dnngp-1-qs52d/dnngp]  DNNGP env2    2     1     120 0.096508    0.001         0.263321          0.229175    245.4
+[pod/dsa8420-dnngp-1-qs52d/dnngp] env2 rep 2 fold 2 lr 0.001 inner r 0.3166515779801853
+[pod/dsa8420-dnngp-1-qs52d/dnngp] env2 rep 2 fold 2 lr 0.0001 inner r 0.17565635995802736
+[pod/dsa8420-dnngp-1-qs52d/dnngp] method  env  rep  fold  n_test        r  best_lr  inner_r_lr0.001  inner_r_lr0.0001  seconds
+[pod/dsa8420-dnngp-1-qs52d/dnngp]  DNNGP env2    2     2     120 0.259576    0.001         0.316652          0.175656    836.1
+[pod/dsa8420-dnngp-1-qs52d/dnngp] env2 rep 2 fold 3 lr 0.001 inner r 0.3281074303517454
+[pod/dsa8420-dnngp-1-qs52d/dnngp] env2 rep 2 fold 3 lr 0.0001 inner r 0.15934064999694247
+[pod/dsa8420-dnngp-1-qs52d/dnngp] method  env  rep  fold  n_test        r  best_lr  inner_r_lr0.001  inner_r_lr0.0001  seconds
+[pod/dsa8420-dnngp-1-qs52d/dnngp]  DNNGP env2    2     3     120 0.224544    0.001         0.328107          0.159341    598.6
+[pod/dsa8420-dnngp-1-qs52d/dnngp] env2 rep 2 fold 4 lr 0.001 inner r 0.4293159408227652
+[pod/dsa8420-dnngp-1-qs52d/dnngp] env2 rep 2 fold 4 lr 0.0001 inner r 0.11799051134590666
+[pod/dsa8420-dnngp-1-qs52d/dnngp] method  env  rep  fold  n_test        r  best_lr  inner_r_lr0.001  inner_r_lr0.0001  seconds
+[pod/dsa8420-dnngp-1-qs52d/dnngp]  DNNGP env2    2     4     120 0.250931    0.001         0.429316          0.117991   1290.5
+[pod/dsa8420-dnngp-1-qs52d/dnngp] env2 rep 2 fold 5 lr 0.001 inner r 0.2423134631610264
+[pod/dsa8420-dnngp-1-qs52d/dnngp] env2 rep 2 fold 5 lr 0.0001 inner r 0.10304041290752165
+[pod/dsa8420-dnngp-1-qs52d/dnngp] method  env  rep  fold  n_test        r  best_lr  inner_r_lr0.001  inner_r_lr0.0001  seconds
+[pod/dsa8420-dnngp-1-qs52d/dnngp]  DNNGP env2    2     5     119 0.322233    0.001         0.242313           0.10304    836.7
+[pod/dsa8420-dnngp-1-qs52d/dnngp] env2 rep 3 fold 1 lr 0.001 inner r 0.45333004250170383
+[pod/dsa8420-dnngp-1-qs52d/dnngp] env2 rep 3 fold 1 lr 0.0001 inner r 0.16642510669611305
+[pod/dsa8420-dnngp-1-qs52d/dnngp] method  env  rep  fold  n_test        r  best_lr  inner_r_lr0.001  inner_r_lr0.0001  seconds
+[pod/dsa8420-dnngp-1-qs52d/dnngp]  DNNGP env2    3     1     120 0.279542    0.001          0.45333          0.166425    474.6
+[pod/dsa8420-dnngp-1-qs52d/dnngp] env2 rep 3 fold 2 lr 0.001 inner r 0.24409692035640665
+[pod/dsa8420-dnngp-1-qs52d/dnngp] env2 rep 3 fold 2 lr 0.0001 inner r 0.1089698849657404
+[pod/dsa8420-dnngp-1-qs52d/dnngp] method  env  rep  fold  n_test        r  best_lr  inner_r_lr0.001  inner_r_lr0.0001  seconds
+[pod/dsa8420-dnngp-1-qs52d/dnngp]  DNNGP env2    3     2     120 0.392857    0.001         0.244097           0.10897    594.9
+[pod/dsa8420-dnngp-1-qs52d/dnngp] env2 rep 3 fold 3 lr 0.001 inner r 0.43399634108755547
+[pod/dsa8420-dnngp-1-qs52d/dnngp] env2 rep 3 fold 3 lr 0.0001 inner r 0.14026398878145174
+[pod/dsa8420-dnngp-1-qs52d/dnngp] method  env  rep  fold  n_test        r  best_lr  inner_r_lr0.001  inner_r_lr0.0001  seconds
+[pod/dsa8420-dnngp-1-qs52d/dnngp]  DNNGP env2    3     3     120 0.134727    0.001         0.433996          0.140264   1286.4
+[pod/dsa8420-dnngp-1-qs52d/dnngp] env2 rep 3 fold 4 lr 0.001 inner r 0.3091273672814367
+[pod/dsa8420-dnngp-1-qs52d/dnngp] env2 rep 3 fold 4 lr 0.0001 inner r 0.06934548245343183
+[pod/dsa8420-dnngp-1-qs52d/dnngp] method  env  rep  fold  n_test        r  best_lr  inner_r_lr0.001  inner_r_lr0.0001  seconds
+[pod/dsa8420-dnngp-1-qs52d/dnngp]  DNNGP env2    3     4     120 0.391046    0.001         0.309127          0.069345    835.2
+[pod/dsa8420-dnngp-1-qs52d/dnngp] env2 rep 3 fold 5 lr 0.001 inner r 0.35084635684968124
+[pod/dsa8420-dnngp-1-qs52d/dnngp] env2 rep 3 fold 5 lr 0.0001 inner r 0.1103169852926809
+[pod/dsa8420-dnngp-1-qs52d/dnngp] method  env  rep  fold  n_test        r  best_lr  inner_r_lr0.001  inner_r_lr0.0001  seconds
+[pod/dsa8420-dnngp-1-qs52d/dnngp]  DNNGP env2    3     5     119 0.352442    0.001         0.350846          0.110317   2095.1
+[pod/dsa8420-dnngp-1-qs52d/dnngp] env2 rep 4 fold 1 lr 0.001 inner r 0.39015364310291467
+[pod/dsa8420-dnngp-1-qs52d/dnngp] env2 rep 4 fold 1 lr 0.0001 inner r 0.15297945862080475
+[pod/dsa8420-dnngp-1-qs52d/dnngp] method  env  rep  fold  n_test       r  best_lr  inner_r_lr0.001  inner_r_lr0.0001  seconds
+[pod/dsa8420-dnngp-1-qs52d/dnngp]  DNNGP env2    4     1     120 0.27099    0.001         0.390154          0.152979   1024.6
+[pod/dsa8420-dnngp-1-qs52d/dnngp] env2 rep 4 fold 2 lr 0.001 inner r 0.3434866889019635
+[pod/dsa8420-dnngp-1-qs52d/dnngp] env2 rep 4 fold 2 lr 0.0001 inner r 0.11127400153273592
+[pod/dsa8420-dnngp-1-qs52d/dnngp] method  env  rep  fold  n_test        r  best_lr  inner_r_lr0.001  inner_r_lr0.0001  seconds
+[pod/dsa8420-dnngp-1-qs52d/dnngp]  DNNGP env2    4     2     120 0.385055    0.001         0.343487          0.111274   1015.5
+[pod/dsa8420-dnngp-1-qs52d/dnngp] env2 rep 4 fold 3 lr 0.001 inner r 0.2883715823541946
+[pod/dsa8420-dnngp-1-qs52d/dnngp] env2 rep 4 fold 3 lr 0.0001 inner r 0.09486059452838713
+[pod/dsa8420-dnngp-1-qs52d/dnngp] method  env  rep  fold  n_test        r  best_lr  inner_r_lr0.001  inner_r_lr0.0001  seconds
+[pod/dsa8420-dnngp-1-qs52d/dnngp]  DNNGP env2    4     3     120 0.144384    0.001         0.288372          0.094861    535.5
+[pod/dsa8420-dnngp-1-qs52d/dnngp] env2 rep 4 fold 4 lr 0.001 inner r 0.3809290961856518
+[pod/dsa8420-dnngp-1-qs52d/dnngp] env2 rep 4 fold 4 lr 0.0001 inner r 0.25137832639155644
+[pod/dsa8420-dnngp-1-qs52d/dnngp] method  env  rep  fold  n_test        r  best_lr  inner_r_lr0.001  inner_r_lr0.0001  seconds
+[pod/dsa8420-dnngp-1-qs52d/dnngp]  DNNGP env2    4     4     120 0.412604    0.001         0.380929          0.251378    775.9
+[pod/dsa8420-dnngp-1-qs52d/dnngp] env2 rep 4 fold 5 lr 0.001 inner r -0.040927741422004
+[pod/dsa8420-dnngp-1-qs52d/dnngp] env2 rep 4 fold 5 lr 0.0001 inner r -0.04224203014093091
+[pod/dsa8420-dnngp-1-qs52d/dnngp] method  env  rep  fold  n_test        r  best_lr  inner_r_lr0.001  inner_r_lr0.0001  seconds
+[pod/dsa8420-dnngp-1-qs52d/dnngp]  DNNGP env2    4     5     119 0.064019    0.001        -0.040928         -0.042242    175.5
+[pod/dsa8420-dnngp-1-qs52d/dnngp] env2 rep 5 fold 1 lr 0.001 inner r 0.5779511868620724
+[pod/dsa8420-dnngp-1-qs52d/dnngp] env2 rep 5 fold 1 lr 0.0001 inner r 0.268978176915803
+[pod/dsa8420-dnngp-1-qs52d/dnngp] method  env  rep  fold  n_test       r  best_lr  inner_r_lr0.001  inner_r_lr0.0001  seconds
+[pod/dsa8420-dnngp-1-qs52d/dnngp]  DNNGP env2    5     1     120 0.34775    0.001         0.577951          0.268978   1375.7
+[pod/dsa8420-dnngp-1-qs52d/dnngp] env2 rep 5 fold 2 lr 0.001 inner r -0.08996385996745765
+[pod/dsa8420-dnngp-1-qs52d/dnngp] env2 rep 5 fold 2 lr 0.0001 inner r -0.09125423265581806
+[pod/dsa8420-dnngp-1-qs52d/dnngp] method  env  rep  fold  n_test        r  best_lr  inner_r_lr0.001  inner_r_lr0.0001  seconds
+[pod/dsa8420-dnngp-1-qs52d/dnngp]  DNNGP env2    5     2     120 0.084058    0.001        -0.089964         -0.091254    175.5
+[pod/dsa8420-dnngp-1-qs52d/dnngp] env2 rep 5 fold 3 lr 0.001 inner r 0.2816589595193363
+[pod/dsa8420-dnngp-1-qs52d/dnngp] env2 rep 5 fold 3 lr 0.0001 inner r 0.19365471050629085
+[pod/dsa8420-dnngp-1-qs52d/dnngp] method  env  rep  fold  n_test        r  best_lr  inner_r_lr0.001  inner_r_lr0.0001  seconds
+[pod/dsa8420-dnngp-1-qs52d/dnngp]  DNNGP env2    5     3     120 0.323243    0.001         0.281659          0.193655    595.8
+[pod/dsa8420-dnngp-1-qs52d/dnngp] env2 rep 5 fold 4 lr 0.001 inner r 0.20838783085268414
+[pod/dsa8420-dnngp-1-qs52d/dnngp] env2 rep 5 fold 4 lr 0.0001 inner r 0.05739917700998946
+[pod/dsa8420-dnngp-1-qs52d/dnngp] method  env  rep  fold  n_test        r  best_lr  inner_r_lr0.001  inner_r_lr0.0001  seconds
+[pod/dsa8420-dnngp-1-qs52d/dnngp]  DNNGP env2    5     4     120 0.107652    0.001         0.208388          0.057399    655.7
+[pod/dsa8420-dnngp-1-qs52d/dnngp] env2 rep 5 fold 5 lr 0.001 inner r 0.19502272368262688
+[pod/dsa8420-dnngp-1-qs52d/dnngp] env2 rep 5 fold 5 lr 0.0001 inner r 0.033508350699241844
+[pod/dsa8420-dnngp-1-qs52d/dnngp] method  env  rep  fold  n_test        r  best_lr  inner_r_lr0.001  inner_r_lr0.0001  seconds
+[pod/dsa8420-dnngp-1-qs52d/dnngp]  DNNGP env2    5     5     119 0.294703    0.001         0.195023          0.033508    715.2
+[pod/dsa8420-dnngp-2-plxh4/dnngp] env3 PCs (599, 265) pheno (599, 4) folds (599, 5)
+[pod/dsa8420-dnngp-2-plxh4/dnngp] env3 rep 1 fold 1 lr 0.001 inner r 0.053952652056816645
+[pod/dsa8420-dnngp-2-plxh4/dnngp] env3 rep 1 fold 1 lr 0.0001 inner r 0.03186134357503893
+[pod/dsa8420-dnngp-2-plxh4/dnngp] Model : /tmp/dnngp_work/env3_rep1_fold1/lr0.001/train_phenotraining1.model.h5
+[pod/dsa8420-dnngp-2-plxh4/dnngp] SNP : /tmp/dnngp_work/env3_rep1_fold1/test.pkl
+[pod/dsa8420-dnngp-2-plxh4/dnngp] Output : /tmp/dnngp_work/env3_rep1_fold1/pred/
+[pod/dsa8420-dnngp-2-plxh4/dnngp] Running time: 0.5282294750213623 Seconds
+[pod/dsa8420-dnngp-2-plxh4/dnngp]  
+[pod/dsa8420-dnngp-2-plxh4/dnngp] ['train_phenotraining1.model.h5', 'train_phenoModelhistory1.csv', 'train_phenoPrediction.validation1.csv'] ['Prediction.ALL.csv']
+[pod/dsa8420-dnngp-2-plxh4/dnngp]     ID  Prediction
+[pod/dsa8420-dnngp-2-plxh4/dnngp] 0   L4   -0.101146
+[pod/dsa8420-dnngp-2-plxh4/dnngp] 1  L12    1.091272
+[pod/dsa8420-dnngp-2-plxh4/dnngp] 2  L15   -0.092559
+[pod/dsa8420-dnngp-2-plxh4/dnngp] 3  L17    0.952485
+[pod/dsa8420-dnngp-2-plxh4/dnngp] 4  L18    0.056070 (120, 2)
+[pod/dsa8420-dnngp-2-plxh4/dnngp] method  env  rep  fold  n_test        r  best_lr  inner_r_lr0.001  inner_r_lr0.0001  seconds
+[pod/dsa8420-dnngp-2-plxh4/dnngp]  DNNGP env3    1     1     120 0.145644    0.001         0.053953          0.031861    300.8
+[pod/dsa8420-dnngp-2-plxh4/dnngp] env3 rep 1 fold 2 lr 0.001 inner r 0.27621488737071387
+[pod/dsa8420-dnngp-2-plxh4/dnngp] env3 rep 1 fold 2 lr 0.0001 inner r 0.027784472385645517
+[pod/dsa8420-dnngp-2-plxh4/dnngp] method  env  rep  fold  n_test        r  best_lr  inner_r_lr0.001  inner_r_lr0.0001  seconds
+[pod/dsa8420-dnngp-2-plxh4/dnngp]  DNNGP env3    1     2     120 0.221442    0.001         0.276215          0.027784    957.2
+[pod/dsa8420-dnngp-2-plxh4/dnngp] env3 rep 1 fold 3 lr 0.001 inner r 0.2648075692952333
+[pod/dsa8420-dnngp-2-plxh4/dnngp] env3 rep 1 fold 3 lr 0.0001 inner r 0.08065766415517919
+[pod/dsa8420-dnngp-2-plxh4/dnngp] method  env  rep  fold  n_test        r  best_lr  inner_r_lr0.001  inner_r_lr0.0001  seconds
+[pod/dsa8420-dnngp-2-plxh4/dnngp]  DNNGP env3    1     3     120 0.402137    0.001         0.264808          0.080658    777.9
+[pod/dsa8420-dnngp-2-plxh4/dnngp] env3 rep 1 fold 4 lr 0.001 inner r 0.2232656468131077
+[pod/dsa8420-dnngp-2-plxh4/dnngp] env3 rep 1 fold 4 lr 0.0001 inner r -0.094191162673466
+[pod/dsa8420-dnngp-2-plxh4/dnngp] method  env  rep  fold  n_test        r  best_lr  inner_r_lr0.001  inner_r_lr0.0001  seconds
+[pod/dsa8420-dnngp-2-plxh4/dnngp]  DNNGP env3    1     4     120 0.159198    0.001         0.223266         -0.094191    958.9
+[pod/dsa8420-dnngp-2-plxh4/dnngp] env3 rep 1 fold 5 lr 0.001 inner r -0.05872102286782211
+[pod/dsa8420-dnngp-2-plxh4/dnngp] env3 rep 1 fold 5 lr 0.0001 inner r -0.05967926989196712
+[pod/dsa8420-dnngp-2-plxh4/dnngp] method  env  rep  fold  n_test        r  best_lr  inner_r_lr0.001  inner_r_lr0.0001  seconds
+[pod/dsa8420-dnngp-2-plxh4/dnngp]  DNNGP env3    1     5     119 -0.15058    0.001        -0.058721         -0.059679    177.5
+[pod/dsa8420-dnngp-2-plxh4/dnngp] env3 rep 2 fold 1 lr 0.001 inner r 0.16583065692663798
+[pod/dsa8420-dnngp-2-plxh4/dnngp] env3 rep 2 fold 1 lr 0.0001 inner r 0.14313780075830504
+[pod/dsa8420-dnngp-2-plxh4/dnngp] method  env  rep  fold  n_test        r  best_lr  inner_r_lr0.001  inner_r_lr0.0001  seconds
+[pod/dsa8420-dnngp-2-plxh4/dnngp]  DNNGP env3    2     1     120 0.146444    0.001         0.165831          0.143138    296.4
+[pod/dsa8420-dnngp-2-plxh4/dnngp] env3 rep 2 fold 2 lr 0.001 inner r 0.2610198706941134
+[pod/dsa8420-dnngp-2-plxh4/dnngp] env3 rep 2 fold 2 lr 0.0001 inner r 0.18384517849652793
+[pod/dsa8420-dnngp-2-plxh4/dnngp] method  env  rep  fold  n_test        r  best_lr  inner_r_lr0.001  inner_r_lr0.0001  seconds
+[pod/dsa8420-dnngp-2-plxh4/dnngp]  DNNGP env3    2     2     120 0.220115    0.001          0.26102          0.183845    957.0
+[pod/dsa8420-dnngp-2-plxh4/dnngp] env3 rep 2 fold 3 lr 0.001 inner r 0.24507539149294638
+[pod/dsa8420-dnngp-2-plxh4/dnngp] env3 rep 2 fold 3 lr 0.0001 inner r 0.22126587204869588
+[pod/dsa8420-dnngp-2-plxh4/dnngp] method  env  rep  fold  n_test        r  best_lr  inner_r_lr0.001  inner_r_lr0.0001  seconds
+[pod/dsa8420-dnngp-2-plxh4/dnngp]  DNNGP env3    2     3     120 0.040553    0.001         0.245075          0.221266    357.2
+[pod/dsa8420-dnngp-2-plxh4/dnngp] env3 rep 2 fold 4 lr 0.001 inner r 0.4060056705980848
+[pod/dsa8420-dnngp-2-plxh4/dnngp] env3 rep 2 fold 4 lr 0.0001 inner r 0.09451272042929308
+[pod/dsa8420-dnngp-2-plxh4/dnngp] method  env  rep  fold  n_test        r  best_lr  inner_r_lr0.001  inner_r_lr0.0001  seconds
+[pod/dsa8420-dnngp-2-plxh4/dnngp]  DNNGP env3    2     4     120 0.266991    0.001         0.406006          0.094513   1497.8
+[pod/dsa8420-dnngp-2-plxh4/dnngp] env3 rep 2 fold 5 lr 0.001 inner r 0.19758057732202336
+[pod/dsa8420-dnngp-2-plxh4/dnngp] env3 rep 2 fold 5 lr 0.0001 inner r 0.16782825305265545
+[pod/dsa8420-dnngp-2-plxh4/dnngp] method  env  rep  fold  n_test        r  best_lr  inner_r_lr0.001  inner_r_lr0.0001  seconds
+[pod/dsa8420-dnngp-2-plxh4/dnngp]  DNNGP env3    2     5     119 0.286836    0.001         0.197581          0.167828    838.5
+[pod/dsa8420-dnngp-2-plxh4/dnngp] env3 rep 3 fold 1 lr 0.001 inner r 0.27039165644756047
+[pod/dsa8420-dnngp-2-plxh4/dnngp] env3 rep 3 fold 1 lr 0.0001 inner r 0.17552486562857908
+[pod/dsa8420-dnngp-2-plxh4/dnngp] method  env  rep  fold  n_test        r  best_lr  inner_r_lr0.001  inner_r_lr0.0001  seconds
+[pod/dsa8420-dnngp-2-plxh4/dnngp]  DNNGP env3    3     1     120 0.261366    0.001         0.270392          0.175525    716.4
+[pod/dsa8420-dnngp-2-plxh4/dnngp] env3 rep 3 fold 2 lr 0.001 inner r 0.2275816858927226
+[pod/dsa8420-dnngp-2-plxh4/dnngp] env3 rep 3 fold 2 lr 0.0001 inner r 0.07282053043247562
+[pod/dsa8420-dnngp-2-plxh4/dnngp] method  env  rep  fold  n_test        r  best_lr  inner_r_lr0.001  inner_r_lr0.0001  seconds
+[pod/dsa8420-dnngp-2-plxh4/dnngp]  DNNGP env3    3     2     120 0.262052    0.001         0.227582          0.072821   1016.5
+[pod/dsa8420-dnngp-2-plxh4/dnngp] env3 rep 3 fold 3 lr 0.001 inner r 0.24812346248886463
+[pod/dsa8420-dnngp-2-plxh4/dnngp] env3 rep 3 fold 3 lr 0.0001 inner r 0.045489156295804994
+[pod/dsa8420-dnngp-2-plxh4/dnngp] method  env  rep  fold  n_test        r  best_lr  inner_r_lr0.001  inner_r_lr0.0001  seconds
+[pod/dsa8420-dnngp-2-plxh4/dnngp]  DNNGP env3    3     3     120 0.086872    0.001         0.248123          0.045489    536.6
+[pod/dsa8420-dnngp-2-plxh4/dnngp] env3 rep 3 fold 4 lr 0.001 inner r 0.2777515174049117
+[pod/dsa8420-dnngp-2-plxh4/dnngp] env3 rep 3 fold 4 lr 0.0001 inner r 0.21690177506390526
+[pod/dsa8420-dnngp-2-plxh4/dnngp] method  env  rep  fold  n_test        r  best_lr  inner_r_lr0.001  inner_r_lr0.0001  seconds
+[pod/dsa8420-dnngp-2-plxh4/dnngp]  DNNGP env3    3     4     120 0.276119    0.001         0.277752          0.216902    656.9
+[pod/dsa8420-dnngp-2-plxh4/dnngp] env3 rep 3 fold 5 lr 0.001 inner r 0.21419370908036015
+[pod/dsa8420-dnngp-2-plxh4/dnngp] env3 rep 3 fold 5 lr 0.0001 inner r 0.11947771118135403
+[pod/dsa8420-dnngp-2-plxh4/dnngp] method  env  rep  fold  n_test        r  best_lr  inner_r_lr0.001  inner_r_lr0.0001  seconds
+[pod/dsa8420-dnngp-2-plxh4/dnngp]  DNNGP env3    3     5     119 0.276957    0.001         0.214194          0.119478    776.6
+[pod/dsa8420-dnngp-2-plxh4/dnngp] env3 rep 4 fold 1 lr 0.001 inner r 0.28719830011753045
+[pod/dsa8420-dnngp-2-plxh4/dnngp] env3 rep 4 fold 1 lr 0.0001 inner r 0.13528889399209681
+[pod/dsa8420-dnngp-2-plxh4/dnngp] method  env  rep  fold  n_test       r  best_lr  inner_r_lr0.001  inner_r_lr0.0001  seconds
+[pod/dsa8420-dnngp-2-plxh4/dnngp]  DNNGP env3    4     1     120 0.31889    0.001         0.287198          0.135289    596.9
+[pod/dsa8420-dnngp-2-plxh4/dnngp] env3 rep 4 fold 2 lr 0.001 inner r 0.33744320947213113
+[pod/dsa8420-dnngp-2-plxh4/dnngp] env3 rep 4 fold 2 lr 0.0001 inner r 0.08562954760327005
+[pod/dsa8420-dnngp-2-plxh4/dnngp] method  env  rep  fold  n_test        r  best_lr  inner_r_lr0.001  inner_r_lr0.0001  seconds
+[pod/dsa8420-dnngp-2-plxh4/dnngp]  DNNGP env3    4     2     120 0.320672    0.001         0.337443           0.08563    956.8
+[pod/dsa8420-dnngp-2-plxh4/dnngp] env3 rep 4 fold 3 lr 0.001 inner r 0.24877444661185424
+[pod/dsa8420-dnngp-2-plxh4/dnngp] env3 rep 4 fold 3 lr 0.0001 inner r 0.16446207679871913
+[pod/dsa8420-dnngp-2-plxh4/dnngp] method  env  rep  fold  n_test        r  best_lr  inner_r_lr0.001  inner_r_lr0.0001  seconds
+[pod/dsa8420-dnngp-2-plxh4/dnngp]  DNNGP env3    4     3     120 0.094175    0.001         0.248774          0.164462    596.5
+[pod/dsa8420-dnngp-2-plxh4/dnngp] env3 rep 4 fold 4 lr 0.001 inner r 0.41384042476685035
+[pod/dsa8420-dnngp-2-plxh4/dnngp] env3 rep 4 fold 4 lr 0.0001 inner r 0.3957611110212964
+[pod/dsa8420-dnngp-2-plxh4/dnngp] method  env  rep  fold  n_test        r  best_lr  inner_r_lr0.001  inner_r_lr0.0001  seconds
+[pod/dsa8420-dnngp-2-plxh4/dnngp]  DNNGP env3    4     4     120 0.124659    0.001          0.41384          0.395761    476.8
+[pod/dsa8420-dnngp-2-plxh4/dnngp] env3 rep 4 fold 5 lr 0.001 inner r 0.04132469445981295
+[pod/dsa8420-dnngp-2-plxh4/dnngp] env3 rep 4 fold 5 lr 0.0001 inner r 0.016475848423713888
+[pod/dsa8420-dnngp-2-plxh4/dnngp] method  env  rep  fold  n_test       r  best_lr  inner_r_lr0.001  inner_r_lr0.0001  seconds
+[pod/dsa8420-dnngp-2-plxh4/dnngp]  DNNGP env3    4     5     119 0.09973    0.001         0.041325          0.016476    296.2
+[pod/dsa8420-dnngp-2-plxh4/dnngp] env3 rep 5 fold 1 lr 0.001 inner r 0.31146102112812535
+[pod/dsa8420-dnngp-2-plxh4/dnngp] env3 rep 5 fold 1 lr 0.0001 inner r 0.2507555219799439
+[pod/dsa8420-dnngp-2-plxh4/dnngp] method  env  rep  fold  n_test         r  best_lr  inner_r_lr0.001  inner_r_lr0.0001  seconds
+[pod/dsa8420-dnngp-2-plxh4/dnngp]  DNNGP env3    5     1     120 -0.009233    0.001         0.311461          0.250756    656.6
+[pod/dsa8420-dnngp-2-plxh4/dnngp] env3 rep 5 fold 2 lr 0.001 inner r 0.07220529014384647
+[pod/dsa8420-dnngp-2-plxh4/dnngp] env3 rep 5 fold 2 lr 0.0001 inner r 0.05658805153260573
+[pod/dsa8420-dnngp-2-plxh4/dnngp] method  env  rep  fold  n_test        r  best_lr  inner_r_lr0.001  inner_r_lr0.0001  seconds
+[pod/dsa8420-dnngp-2-plxh4/dnngp]  DNNGP env3    5     2     120 0.136335    0.001         0.072205          0.056588    236.5
+[pod/dsa8420-dnngp-2-plxh4/dnngp] env3 rep 5 fold 3 lr 0.001 inner r 0.34853101989410534
+[pod/dsa8420-dnngp-2-plxh4/dnngp] env3 rep 5 fold 3 lr 0.0001 inner r 0.35740033116946157
+[pod/dsa8420-dnngp-2-plxh4/dnngp] method  env  rep  fold  n_test        r  best_lr  inner_r_lr0.001  inner_r_lr0.0001  seconds
+[pod/dsa8420-dnngp-2-plxh4/dnngp]  DNNGP env3    5     3     120 0.061204   0.0001         0.348531            0.3574    356.5
+[pod/dsa8420-dnngp-2-plxh4/dnngp] env3 rep 5 fold 4 lr 0.001 inner r 0.20789821282574977
+[pod/dsa8420-dnngp-2-plxh4/dnngp] env3 rep 5 fold 4 lr 0.0001 inner r 0.11730935899363998
+[pod/dsa8420-dnngp-2-plxh4/dnngp] method  env  rep  fold  n_test        r  best_lr  inner_r_lr0.001  inner_r_lr0.0001  seconds
+[pod/dsa8420-dnngp-2-plxh4/dnngp]  DNNGP env3    5     4     120 0.211343    0.001         0.207898          0.117309    956.6
+[pod/dsa8420-dnngp-2-plxh4/dnngp] env3 rep 5 fold 5 lr 0.001 inner r 0.16089669369354628
+[pod/dsa8420-dnngp-2-plxh4/dnngp] env3 rep 5 fold 5 lr 0.0001 inner r 0.04164921783018374
+[pod/dsa8420-dnngp-2-plxh4/dnngp] method  env  rep  fold  n_test        r  best_lr  inner_r_lr0.001  inner_r_lr0.0001  seconds
+[pod/dsa8420-dnngp-2-plxh4/dnngp]  DNNGP env3    5     5     119 0.243014    0.001         0.160897          0.041649    776.6
+[pod/dsa8420-dnngp-3-cp5nc/dnngp] env4 PCs (599, 265) pheno (599, 4) folds (599, 5)
+[pod/dsa8420-dnngp-3-cp5nc/dnngp] env4 rep 1 fold 1 lr 0.001 inner r 0.330210256250714
+[pod/dsa8420-dnngp-3-cp5nc/dnngp] env4 rep 1 fold 1 lr 0.0001 inner r 0.012965161300054654
+[pod/dsa8420-dnngp-3-cp5nc/dnngp] Model : /tmp/dnngp_work/env4_rep1_fold1/lr0.001/train_phenotraining1.model.h5
+[pod/dsa8420-dnngp-3-cp5nc/dnngp] SNP : /tmp/dnngp_work/env4_rep1_fold1/test.pkl
+[pod/dsa8420-dnngp-3-cp5nc/dnngp] Output : /tmp/dnngp_work/env4_rep1_fold1/pred/
+[pod/dsa8420-dnngp-3-cp5nc/dnngp] Running time: 0.2456192970275879 Seconds
+[pod/dsa8420-dnngp-3-cp5nc/dnngp]  
+[pod/dsa8420-dnngp-3-cp5nc/dnngp] ['train_phenotraining1.model.h5', 'train_phenoModelhistory1.csv', 'train_phenoPrediction.validation1.csv'] ['Prediction.ALL.csv']
+[pod/dsa8420-dnngp-3-cp5nc/dnngp]     ID  Prediction
+[pod/dsa8420-dnngp-3-cp5nc/dnngp] 0   L4    0.587138
+[pod/dsa8420-dnngp-3-cp5nc/dnngp] 1  L12   -0.625772
+[pod/dsa8420-dnngp-3-cp5nc/dnngp] 2  L15   -0.906863
+[pod/dsa8420-dnngp-3-cp5nc/dnngp] 3  L17   -0.717171
+[pod/dsa8420-dnngp-3-cp5nc/dnngp] 4  L18   -0.374703 (120, 2)
+[pod/dsa8420-dnngp-3-cp5nc/dnngp] method  env  rep  fold  n_test        r  best_lr  inner_r_lr0.001  inner_r_lr0.0001  seconds
+[pod/dsa8420-dnngp-3-cp5nc/dnngp]  DNNGP env4    1     1     120 0.413318    0.001          0.33021          0.012965    832.7
+[pod/dsa8420-dnngp-3-cp5nc/dnngp] env4 rep 1 fold 2 lr 0.001 inner r 0.23181773549262502
+[pod/dsa8420-dnngp-3-cp5nc/dnngp] env4 rep 1 fold 2 lr 0.0001 inner r -0.0045139408818090365
+[pod/dsa8420-dnngp-3-cp5nc/dnngp] method  env  rep  fold  n_test        r  best_lr  inner_r_lr0.001  inner_r_lr0.0001  seconds
+[pod/dsa8420-dnngp-3-cp5nc/dnngp]  DNNGP env4    1     2     120 0.352464    0.001         0.231818         -0.004514    471.6
+[pod/dsa8420-dnngp-3-cp5nc/dnngp] env4 rep 1 fold 3 lr 0.001 inner r 0.2065885601408323
+[pod/dsa8420-dnngp-3-cp5nc/dnngp] env4 rep 1 fold 3 lr 0.0001 inner r 0.15279933977383423
+[pod/dsa8420-dnngp-3-cp5nc/dnngp] method  env  rep  fold  n_test        r  best_lr  inner_r_lr0.001  inner_r_lr0.0001  seconds
+[pod/dsa8420-dnngp-3-cp5nc/dnngp]  DNNGP env4    1     3     120 0.241379    0.001         0.206589          0.152799    411.5
+[pod/dsa8420-dnngp-3-cp5nc/dnngp] env4 rep 1 fold 4 lr 0.001 inner r 0.22756236300344967
+[pod/dsa8420-dnngp-3-cp5nc/dnngp] env4 rep 1 fold 4 lr 0.0001 inner r 0.04461341029596993
+[pod/dsa8420-dnngp-3-cp5nc/dnngp] method  env  rep  fold  n_test        r  best_lr  inner_r_lr0.001  inner_r_lr0.0001  seconds
+[pod/dsa8420-dnngp-3-cp5nc/dnngp]  DNNGP env4    1     4     120 0.337092    0.001         0.227562          0.044613    351.5
+[pod/dsa8420-dnngp-3-cp5nc/dnngp] env4 rep 1 fold 5 lr 0.001 inner r 0.3685917949029272
+[pod/dsa8420-dnngp-3-cp5nc/dnngp] env4 rep 1 fold 5 lr 0.0001 inner r 0.25931934407509777
+[pod/dsa8420-dnngp-3-cp5nc/dnngp] method  env  rep  fold  n_test        r  best_lr  inner_r_lr0.001  inner_r_lr0.0001  seconds
+[pod/dsa8420-dnngp-3-cp5nc/dnngp]  DNNGP env4    1     5     119 0.141699    0.001         0.368592          0.259319    231.3
+[pod/dsa8420-dnngp-3-cp5nc/dnngp] env4 rep 2 fold 1 lr 0.001 inner r 0.31832154492526044
+[pod/dsa8420-dnngp-3-cp5nc/dnngp] env4 rep 2 fold 1 lr 0.0001 inner r 0.1655159695202866
+[pod/dsa8420-dnngp-3-cp5nc/dnngp] method  env  rep  fold  n_test        r  best_lr  inner_r_lr0.001  inner_r_lr0.0001  seconds
+[pod/dsa8420-dnngp-3-cp5nc/dnngp]  DNNGP env4    2     1     120 0.176212    0.001         0.318322          0.165516    471.6
+[pod/dsa8420-dnngp-3-cp5nc/dnngp] env4 rep 2 fold 2 lr 0.001 inner r 0.33177292542178777
+[pod/dsa8420-dnngp-3-cp5nc/dnngp] env4 rep 2 fold 2 lr 0.0001 inner r 0.22346139635665604
+[pod/dsa8420-dnngp-3-cp5nc/dnngp] method  env  rep  fold  n_test        r  best_lr  inner_r_lr0.001  inner_r_lr0.0001  seconds
+[pod/dsa8420-dnngp-3-cp5nc/dnngp]  DNNGP env4    2     2     120 0.217933    0.001         0.331773          0.223461    411.6
+[pod/dsa8420-dnngp-3-cp5nc/dnngp] env4 rep 2 fold 3 lr 0.001 inner r 0.27029040630689927
+[pod/dsa8420-dnngp-3-cp5nc/dnngp] env4 rep 2 fold 3 lr 0.0001 inner r 0.006513136961086449
+[pod/dsa8420-dnngp-3-cp5nc/dnngp] method  env  rep  fold  n_test        r  best_lr  inner_r_lr0.001  inner_r_lr0.0001  seconds
+[pod/dsa8420-dnngp-3-cp5nc/dnngp]  DNNGP env4    2     3     120 0.315759    0.001          0.27029          0.006513    531.6
+[pod/dsa8420-dnngp-3-cp5nc/dnngp] env4 rep 2 fold 4 lr 0.001 inner r 0.3290411827282219
+[pod/dsa8420-dnngp-3-cp5nc/dnngp] env4 rep 2 fold 4 lr 0.0001 inner r 0.11192605269318184
+[pod/dsa8420-dnngp-3-cp5nc/dnngp] method  env  rep  fold  n_test        r  best_lr  inner_r_lr0.001  inner_r_lr0.0001  seconds
+[pod/dsa8420-dnngp-3-cp5nc/dnngp]  DNNGP env4    2     4     120 0.393885    0.001         0.329041          0.111926    651.6
+[pod/dsa8420-dnngp-3-cp5nc/dnngp] env4 rep 2 fold 5 lr 0.001 inner r 0.4120455933680246
+[pod/dsa8420-dnngp-3-cp5nc/dnngp] env4 rep 2 fold 5 lr 0.0001 inner r 0.14403089916949238
+[pod/dsa8420-dnngp-3-cp5nc/dnngp] method  env  rep  fold  n_test        r  best_lr  inner_r_lr0.001  inner_r_lr0.0001  seconds
+[pod/dsa8420-dnngp-3-cp5nc/dnngp]  DNNGP env4    2     5     119 0.407245    0.001         0.412046          0.144031    591.3
+[pod/dsa8420-dnngp-3-cp5nc/dnngp] env4 rep 3 fold 1 lr 0.001 inner r 0.3178422342193177
+[pod/dsa8420-dnngp-3-cp5nc/dnngp] env4 rep 3 fold 1 lr 0.0001 inner r 0.09991318816809473
+[pod/dsa8420-dnngp-3-cp5nc/dnngp] method  env  rep  fold  n_test        r  best_lr  inner_r_lr0.001  inner_r_lr0.0001  seconds
+[pod/dsa8420-dnngp-3-cp5nc/dnngp]  DNNGP env4    3     1     120 0.364025    0.001         0.317842          0.099913    651.5
+[pod/dsa8420-dnngp-3-cp5nc/dnngp] env4 rep 3 fold 2 lr 0.001 inner r 0.31265998137471906
+[pod/dsa8420-dnngp-3-cp5nc/dnngp] env4 rep 3 fold 2 lr 0.0001 inner r 0.06775753295867043
+[pod/dsa8420-dnngp-3-cp5nc/dnngp] method  env  rep  fold  n_test        r  best_lr  inner_r_lr0.001  inner_r_lr0.0001  seconds
+[pod/dsa8420-dnngp-3-cp5nc/dnngp]  DNNGP env4    3     2     120 0.441355    0.001          0.31266          0.067758    591.6
+[pod/dsa8420-dnngp-3-cp5nc/dnngp] env4 rep 3 fold 3 lr 0.001 inner r 0.40634493409745204
+[pod/dsa8420-dnngp-3-cp5nc/dnngp] env4 rep 3 fold 3 lr 0.0001 inner r 0.17793698854478956
+[pod/dsa8420-dnngp-3-cp5nc/dnngp] method  env  rep  fold  n_test        r  best_lr  inner_r_lr0.001  inner_r_lr0.0001  seconds
+[pod/dsa8420-dnngp-3-cp5nc/dnngp]  DNNGP env4    3     3     120 0.278105    0.001         0.406345          0.177937    471.5
+[pod/dsa8420-dnngp-3-cp5nc/dnngp] env4 rep 3 fold 4 lr 0.001 inner r 0.3170365999670155
+[pod/dsa8420-dnngp-3-cp5nc/dnngp] env4 rep 3 fold 4 lr 0.0001 inner r 0.1410830083102785
+[pod/dsa8420-dnngp-3-cp5nc/dnngp] method  env  rep  fold  n_test        r  best_lr  inner_r_lr0.001  inner_r_lr0.0001  seconds
+[pod/dsa8420-dnngp-3-cp5nc/dnngp]  DNNGP env4    3     4     120 0.316891    0.001         0.317037          0.141083    531.6
+[pod/dsa8420-dnngp-3-cp5nc/dnngp] env4 rep 3 fold 5 lr 0.001 inner r -0.04142078117433562
+[pod/dsa8420-dnngp-3-cp5nc/dnngp] env4 rep 3 fold 5 lr 0.0001 inner r -0.041914134113291354
+[pod/dsa8420-dnngp-3-cp5nc/dnngp] method  env  rep  fold  n_test         r  best_lr  inner_r_lr0.001  inner_r_lr0.0001  seconds
+[pod/dsa8420-dnngp-3-cp5nc/dnngp]  DNNGP env4    3     5     119 -0.004853    0.001        -0.041421         -0.041914     89.4
+[pod/dsa8420-dnngp-3-cp5nc/dnngp] env4 rep 4 fold 1 lr 0.001 inner r 0.3607653186482879
+[pod/dsa8420-dnngp-3-cp5nc/dnngp] env4 rep 4 fold 1 lr 0.0001 inner r 0.24418669306806368
+[pod/dsa8420-dnngp-3-cp5nc/dnngp] method  env  rep  fold  n_test        r  best_lr  inner_r_lr0.001  inner_r_lr0.0001  seconds
+[pod/dsa8420-dnngp-3-cp5nc/dnngp]  DNNGP env4    4     1     120 0.117026    0.001         0.360765          0.244187    291.6
+[pod/dsa8420-dnngp-3-cp5nc/dnngp] env4 rep 4 fold 2 lr 0.001 inner r -0.03542664715658343
+[pod/dsa8420-dnngp-3-cp5nc/dnngp] env4 rep 4 fold 2 lr 0.0001 inner r -0.036166455434907284
+[pod/dsa8420-dnngp-3-cp5nc/dnngp] method  env  rep  fold  n_test        r  best_lr  inner_r_lr0.001  inner_r_lr0.0001  seconds
+[pod/dsa8420-dnngp-3-cp5nc/dnngp]  DNNGP env4    4     2     120 0.117227    0.001        -0.035427         -0.036166     89.7
+[pod/dsa8420-dnngp-3-cp5nc/dnngp] env4 rep 4 fold 3 lr 0.001 inner r -0.031480896138745856
+[pod/dsa8420-dnngp-3-cp5nc/dnngp] env4 rep 4 fold 3 lr 0.0001 inner r -0.03254257249261554
+[pod/dsa8420-dnngp-3-cp5nc/dnngp] method  env  rep  fold  n_test       r  best_lr  inner_r_lr0.001  inner_r_lr0.0001  seconds
+[pod/dsa8420-dnngp-3-cp5nc/dnngp]  DNNGP env4    4     3     120 0.15861    0.001        -0.031481         -0.032543     89.6
+[pod/dsa8420-dnngp-3-cp5nc/dnngp] env4 rep 4 fold 4 lr 0.001 inner r 0.3353380077061193
+[pod/dsa8420-dnngp-3-cp5nc/dnngp] env4 rep 4 fold 4 lr 0.0001 inner r 0.31101506760220854
+[pod/dsa8420-dnngp-3-cp5nc/dnngp] method  env  rep  fold  n_test        r  best_lr  inner_r_lr0.001  inner_r_lr0.0001  seconds
+[pod/dsa8420-dnngp-3-cp5nc/dnngp]  DNNGP env4    4     4     120 0.144071    0.001         0.335338          0.311015    171.6
+[pod/dsa8420-dnngp-3-cp5nc/dnngp] env4 rep 4 fold 5 lr 0.001 inner r -0.050042737245411306
+[pod/dsa8420-dnngp-3-cp5nc/dnngp] env4 rep 4 fold 5 lr 0.0001 inner r -0.05051668681554446
+[pod/dsa8420-dnngp-3-cp5nc/dnngp] method  env  rep  fold  n_test        r  best_lr  inner_r_lr0.001  inner_r_lr0.0001  seconds
+[pod/dsa8420-dnngp-3-cp5nc/dnngp]  DNNGP env4    4     5     119 0.116525    0.001        -0.050043         -0.050517     89.5
+[pod/dsa8420-dnngp-3-cp5nc/dnngp] env4 rep 5 fold 1 lr 0.001 inner r 0.31984100465426524
+[pod/dsa8420-dnngp-3-cp5nc/dnngp] env4 rep 5 fold 1 lr 0.0001 inner r 0.2510531506216139
+[pod/dsa8420-dnngp-3-cp5nc/dnngp] method  env  rep  fold  n_test       r  best_lr  inner_r_lr0.001  inner_r_lr0.0001  seconds
+[pod/dsa8420-dnngp-3-cp5nc/dnngp]  DNNGP env4    5     1     120 0.23247    0.001         0.319841          0.251053    222.6
+[pod/dsa8420-dnngp-3-cp5nc/dnngp] env4 rep 5 fold 2 lr 0.001 inner r 0.16349643388193466
+[pod/dsa8420-dnngp-3-cp5nc/dnngp] env4 rep 5 fold 2 lr 0.0001 inner r -0.011084789219408434
+[pod/dsa8420-dnngp-3-cp5nc/dnngp] method  env  rep  fold  n_test        r  best_lr  inner_r_lr0.001  inner_r_lr0.0001  seconds
+[pod/dsa8420-dnngp-3-cp5nc/dnngp]  DNNGP env4    5     2     120 0.244934    0.001         0.163496         -0.011085    490.6
+[pod/dsa8420-dnngp-3-cp5nc/dnngp] env4 rep 5 fold 3 lr 0.001 inner r 0.328154468820658
+[pod/dsa8420-dnngp-3-cp5nc/dnngp] env4 rep 5 fold 3 lr 0.0001 inner r 0.17241824926456206
+[pod/dsa8420-dnngp-3-cp5nc/dnngp] method  env  rep  fold  n_test        r  best_lr  inner_r_lr0.001  inner_r_lr0.0001  seconds
+[pod/dsa8420-dnngp-3-cp5nc/dnngp]  DNNGP env4    5     3     120 0.305888    0.001         0.328154          0.172418    471.6
+[pod/dsa8420-dnngp-3-cp5nc/dnngp] env4 rep 5 fold 4 lr 0.001 inner r 0.1650517795597456
+[pod/dsa8420-dnngp-3-cp5nc/dnngp] env4 rep 5 fold 4 lr 0.0001 inner r 0.08570517907613237
+[pod/dsa8420-dnngp-3-cp5nc/dnngp] method  env  rep  fold  n_test        r  best_lr  inner_r_lr0.001  inner_r_lr0.0001  seconds
+[pod/dsa8420-dnngp-3-cp5nc/dnngp]  DNNGP env4    5     4     120 0.236058    0.001         0.165052          0.085705    351.6
+[pod/dsa8420-dnngp-3-cp5nc/dnngp] env4 rep 5 fold 5 lr 0.001 inner r 0.30024592077830925
+[pod/dsa8420-dnngp-3-cp5nc/dnngp] env4 rep 5 fold 5 lr 0.0001 inner r 0.12113764320341242
+[pod/dsa8420-dnngp-3-cp5nc/dnngp] method  env  rep  fold  n_test        r  best_lr  inner_r_lr0.001  inner_r_lr0.0001  seconds
+[pod/dsa8420-dnngp-3-cp5nc/dnngp]  DNNGP env4    5     5     119 0.318715    0.001         0.300246          0.121138    411.4

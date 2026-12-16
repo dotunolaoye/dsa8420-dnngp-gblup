@@ -1,0 +1,231 @@
+Installing package into ‘/usr/local/lib/R/site-library’
+(as ‘lib’ is unspecified)
+also installing the dependency ‘truncnorm’
+
+trying URL 'https://p3m.dev/cran/__linux__/noble/2025-02-27/src/contrib/truncnorm_1.0-9.tar.gz'
+Content type 'binary/octet-stream' length 21813 bytes (21 KB)
+==================================================
+downloaded 21 KB
+
+trying URL 'https://p3m.dev/cran/__linux__/noble/2025-02-27/src/contrib/BGLR_1.1.3.tar.gz'
+Content type 'binary/octet-stream' length 4614542 bytes (4.4 MB)
+==================================================
+downloaded 4.4 MB
+
+* installing *binary* package ‘truncnorm’ ...
+* DONE (truncnorm)
+* installing *binary* package ‘BGLR’ ...
+* DONE (BGLR)
+
+The downloaded source packages are in
+	‘/tmp/RtmpCS1apk/downloaded_packages’
+[1] 599   5
+[1] 599   6
+[1] TRUE
+[1] 599 599
+[1] 0.9983306
+  method  env rep fold n_test         r seconds
+1  GBLUP env1   1    1    120 0.5733529    10.1
+  method  env rep fold n_test         r seconds
+2  GBLUP env1   1    2    120 0.5075419    10.3
+  method  env rep fold n_test         r seconds
+3  GBLUP env1   1    3    120 0.4437509    10.3
+  method  env rep fold n_test         r seconds
+4  GBLUP env1   1    4    120 0.6953513    10.1
+  method  env rep fold n_test         r seconds
+5  GBLUP env1   1    5    119 0.3132121    10.1
+  method  env rep fold n_test         r seconds
+6  GBLUP env1   2    1    120 0.4284094    10.2
+  method  env rep fold n_test         r seconds
+7  GBLUP env1   2    2    120 0.5240582    10.2
+  method  env rep fold n_test         r seconds
+8  GBLUP env1   2    3    120 0.5080857    10.1
+  method  env rep fold n_test         r seconds
+9  GBLUP env1   2    4    120 0.6890174    10.1
+   method  env rep fold n_test         r seconds
+10  GBLUP env1   2    5    119 0.4770414    10.2
+   method  env rep fold n_test         r seconds
+11  GBLUP env1   3    1    120 0.5468694    10.1
+   method  env rep fold n_test         r seconds
+12  GBLUP env1   3    2    120 0.6112468    10.1
+   method  env rep fold n_test         r seconds
+13  GBLUP env1   3    3    120 0.5757787    10.1
+   method  env rep fold n_test         r seconds
+14  GBLUP env1   3    4    120 0.4245493    10.2
+   method  env rep fold n_test         r seconds
+15  GBLUP env1   3    5    119 0.4658055    10.1
+   method  env rep fold n_test         r seconds
+16  GBLUP env1   4    1    120 0.5784629    10.2
+   method  env rep fold n_test         r seconds
+17  GBLUP env1   4    2    120 0.4581074    10.2
+   method  env rep fold n_test         r seconds
+18  GBLUP env1   4    3    120 0.5655462    10.2
+   method  env rep fold n_test         r seconds
+19  GBLUP env1   4    4    120 0.4751225    10.2
+   method  env rep fold n_test         r seconds
+20  GBLUP env1   4    5    119 0.5690679    10.4
+   method  env rep fold n_test         r seconds
+21  GBLUP env1   5    1    120 0.4375158    10.2
+   method  env rep fold n_test         r seconds
+22  GBLUP env1   5    2    120 0.5600554    10.2
+   method  env rep fold n_test         r seconds
+23  GBLUP env1   5    3    120 0.5100292    10.1
+   method  env rep fold n_test         r seconds
+24  GBLUP env1   5    4    120 0.5333917    10.3
+   method  env rep fold n_test         r seconds
+25  GBLUP env1   5    5    119 0.5690424    10.2
+   method  env rep fold n_test         r seconds
+26  GBLUP env2   1    1    120 0.5913768    10.2
+   method  env rep fold n_test         r seconds
+27  GBLUP env2   1    2    120 0.4348946    10.3
+   method  env rep fold n_test         r seconds
+28  GBLUP env2   1    3    120 0.5958645    10.1
+   method  env rep fold n_test         r seconds
+29  GBLUP env2   1    4    120 0.3508915    10.1
+   method  env rep fold n_test         r seconds
+30  GBLUP env2   1    5    119 0.3914412    10.1
+   method  env rep fold n_test        r seconds
+31  GBLUP env2   2    1    120 0.523376    10.1
+   method  env rep fold n_test         r seconds
+32  GBLUP env2   2    2    120 0.4700951    10.2
+   method  env rep fold n_test         r seconds
+33  GBLUP env2   2    3    120 0.4371549    10.3
+   method  env rep fold n_test        r seconds
+34  GBLUP env2   2    4    120 0.477612    10.2
+   method  env rep fold n_test         r seconds
+35  GBLUP env2   2    5    119 0.5101909    10.1
+   method  env rep fold n_test         r seconds
+36  GBLUP env2   3    1    120 0.4440378    10.2
+   method  env rep fold n_test         r seconds
+37  GBLUP env2   3    2    120 0.5703837    10.2
+   method  env rep fold n_test         r seconds
+38  GBLUP env2   3    3    120 0.4337517    10.2
+   method  env rep fold n_test         r seconds
+39  GBLUP env2   3    4    120 0.6340766    10.2
+   method  env rep fold n_test        r seconds
+40  GBLUP env2   3    5    119 0.556422    10.2
+   method  env rep fold n_test         r seconds
+41  GBLUP env2   4    1    120 0.4069078    10.4
+   method  env rep fold n_test         r seconds
+42  GBLUP env2   4    2    120 0.4887216    10.1
+   method  env rep fold n_test         r seconds
+43  GBLUP env2   4    3    120 0.4522085    10.2
+   method  env rep fold n_test         r seconds
+44  GBLUP env2   4    4    120 0.6516391    10.2
+   method  env rep fold n_test         r seconds
+45  GBLUP env2   4    5    119 0.5118469    10.2
+   method  env rep fold n_test        r seconds
+46  GBLUP env2   5    1    120 0.549497    10.2
+   method  env rep fold n_test         r seconds
+47  GBLUP env2   5    2    120 0.4450831    10.3
+   method  env rep fold n_test         r seconds
+48  GBLUP env2   5    3    120 0.5225543    10.3
+   method  env rep fold n_test         r seconds
+49  GBLUP env2   5    4    120 0.3285926    10.2
+   method  env rep fold n_test         r seconds
+50  GBLUP env2   5    5    119 0.4799446    10.1
+   method  env rep fold n_test         r seconds
+51  GBLUP env3   1    1    120 0.3993235    10.2
+   method  env rep fold n_test         r seconds
+52  GBLUP env3   1    2    120 0.3334147    10.2
+   method  env rep fold n_test         r seconds
+53  GBLUP env3   1    3    120 0.4196289    10.1
+   method  env rep fold n_test        r seconds
+54  GBLUP env3   1    4    120 0.294775    10.2
+   method  env rep fold n_test         r seconds
+55  GBLUP env3   1    5    119 0.3873445    10.2
+   method  env rep fold n_test         r seconds
+56  GBLUP env3   2    1    120 0.3582779    10.2
+   method  env rep fold n_test         r seconds
+57  GBLUP env3   2    2    120 0.4380341    10.2
+   method  env rep fold n_test         r seconds
+58  GBLUP env3   2    3    120 0.3860613    10.3
+   method  env rep fold n_test         r seconds
+59  GBLUP env3   2    4    120 0.3399662    10.2
+   method  env rep fold n_test        r seconds
+60  GBLUP env3   2    5    119 0.297019    10.2
+   method  env rep fold n_test         r seconds
+61  GBLUP env3   3    1    120 0.4358716    10.1
+   method  env rep fold n_test         r seconds
+62  GBLUP env3   3    2    120 0.3967276    10.2
+   method  env rep fold n_test         r seconds
+63  GBLUP env3   3    3    120 0.3301943    10.1
+   method  env rep fold n_test         r seconds
+64  GBLUP env3   3    4    120 0.4917525    10.2
+   method  env rep fold n_test         r seconds
+65  GBLUP env3   3    5    119 0.4066035    10.2
+   method  env rep fold n_test         r seconds
+66  GBLUP env3   4    1    120 0.3437615    10.2
+   method  env rep fold n_test         r seconds
+67  GBLUP env3   4    2    120 0.3289554    10.2
+   method  env rep fold n_test        r seconds
+68  GBLUP env3   4    3    120 0.331322    10.2
+   method  env rep fold n_test         r seconds
+69  GBLUP env3   4    4    120 0.5587195    10.2
+   method  env rep fold n_test         r seconds
+70  GBLUP env3   4    5    119 0.4491409    10.1
+   method  env rep fold n_test         r seconds
+71  GBLUP env3   5    1    120 0.4232524    10.1
+   method  env rep fold n_test         r seconds
+72  GBLUP env3   5    2    120 0.3956785    10.2
+   method  env rep fold n_test         r seconds
+73  GBLUP env3   5    3    120 0.5377334    10.2
+   method  env rep fold n_test         r seconds
+74  GBLUP env3   5    4    120 0.1817131    10.1
+   method  env rep fold n_test         r seconds
+75  GBLUP env3   5    5    119 0.3642816    10.3
+   method  env rep fold n_test         r seconds
+76  GBLUP env4   1    1    120 0.4072165    10.2
+   method  env rep fold n_test         r seconds
+77  GBLUP env4   1    2    120 0.4314182    10.1
+   method  env rep fold n_test         r seconds
+78  GBLUP env4   1    3    120 0.4376087    10.2
+   method  env rep fold n_test         r seconds
+79  GBLUP env4   1    4    120 0.5596475    10.2
+   method  env rep fold n_test         r seconds
+80  GBLUP env4   1    5    119 0.3798693    10.1
+   method  env rep fold n_test         r seconds
+81  GBLUP env4   2    1    120 0.3326614    10.1
+   method  env rep fold n_test         r seconds
+82  GBLUP env4   2    2    120 0.5103496    10.2
+   method  env rep fold n_test         r seconds
+83  GBLUP env4   2    3    120 0.4607229    10.2
+   method  env rep fold n_test         r seconds
+84  GBLUP env4   2    4    120 0.4476054    10.1
+   method  env rep fold n_test         r seconds
+85  GBLUP env4   2    5    119 0.5079401    10.2
+   method  env rep fold n_test         r seconds
+86  GBLUP env4   3    1    120 0.4844315    10.1
+   method  env rep fold n_test         r seconds
+87  GBLUP env4   3    2    120 0.4172658    10.2
+   method  env rep fold n_test         r seconds
+88  GBLUP env4   3    3    120 0.5173015    10.1
+   method  env rep fold n_test         r seconds
+89  GBLUP env4   3    4    120 0.4666049    10.2
+   method  env rep fold n_test         r seconds
+90  GBLUP env4   3    5    119 0.4797192    10.1
+   method  env rep fold n_test         r seconds
+91  GBLUP env4   4    1    120 0.3718536    10.2
+   method  env rep fold n_test         r seconds
+92  GBLUP env4   4    2    120 0.4449784    10.1
+   method  env rep fold n_test         r seconds
+93  GBLUP env4   4    3    120 0.4744564    10.1
+   method  env rep fold n_test         r seconds
+94  GBLUP env4   4    4    120 0.5590429    10.2
+   method  env rep fold n_test         r seconds
+95  GBLUP env4   4    5    119 0.4990732    10.1
+   method  env rep fold n_test         r seconds
+96  GBLUP env4   5    1    120 0.4725366    10.2
+   method  env rep fold n_test         r seconds
+97  GBLUP env4   5    2    120 0.4766631    10.3
+   method  env rep fold n_test         r seconds
+98  GBLUP env4   5    3    120 0.3725549    10.1
+   method  env rep fold n_test         r seconds
+99  GBLUP env4   5    4    120 0.4551592    10.1
+    method  env rep fold n_test         r seconds
+100  GBLUP env4   5    5    119 0.3743809    10.1
+   env         r
+1 env1 0.5216165
+2 env2 0.4903426
+3 env3 0.3851821
+4 env4 0.4536425
