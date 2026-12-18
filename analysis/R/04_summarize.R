@@ -30,7 +30,6 @@ write.csv(diff_summ, file.path(res, "paired_difference.csv"), row.names = FALSE)
 aggregate(seconds ~ env, gb, mean)
 aggregate(seconds ~ env, dn, mean)
 
-# I drew a boxplot of the fold accuracies to show the spread for each model and environment
 # I coloured the two models and put them side by side in each environment to make the comparison easy to read
 both$method = factor(both$method, levels = c("GBLUP", "DNNGP"))
 cl = c("#0072B2", "#E69F00")
