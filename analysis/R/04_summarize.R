@@ -31,8 +31,15 @@ aggregate(seconds ~ env, gb, mean)
 aggregate(seconds ~ env, dn, mean)
 
 # I drew a boxplot of the fold accuracies to show the spread for each model and environment
-png(file.path(res, "accuracy_boxplot.png"), width = 2000, height = 1200, res = 200)
-par(mar = c(7, 5, 3, 1))
-boxplot(r ~ method + env, data = both, col = c("grey80", "grey40"), las = 2, sep = " ",
-        xlab = "", ylab = "Prediction accuracy (r)", main = "GBLUP and DNNGP, repeated 5-fold CV")
+# I coloured the two models and put them side by side in each environment to make the comparison easy to read
+both$method = factor(both$method, levels = c("GBLUP", "DNNGP"))
+cl = c("#0072B2", "#E69F00")
+png(file.path(res, "accuracy_boxplot.png"), width = 1600, height = 1000, res = 200)
+par(mar = c(4, 4.5, 1, 1), las = 1)
+boxplot(r ~ method + env, data = both, at = rep(1:4 * 3, each = 2) + c(-0.5, 0.5), col = cl,
+        xaxt = "n", ylim = c(-0.2, 0.8), xlab = "Environment", ylab = "Prediction accuracy (r)")
+axis(1, at = 1:4 * 3, labels = c("env1", "env2", "env3", "env4"))
+# I added a line at zero to show the folds where the prediction went the wrong way
+abline(h = 0, lty = 2, col = "grey50")
+legend("topright", legend = levels(both$method), fill = cl, horiz = TRUE, bty = "n")
 dev.off()
